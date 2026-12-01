@@ -25,8 +25,13 @@ for (const asset of assets) {
     await copyFile(sourcePath, destinationPath);
 }
 
-// Copy open-source fonts for docs preview
-const directories = [{ source: 'dist/fonts', destination: 'docs/assets/fonts' }];
+// Copy open-source fonts and sample images for docs preview
+const directories = [
+    { source: 'dist/fonts', destination: 'docs/assets/fonts' },
+    { source: 'dist/images', destination: 'docs/images' },
+    { source: 'vendor/uikit-site/static/docs/images', destination: 'docs/images' },
+    { source: 'tests/images', destination: 'docs/images' },
+];
 
 for (const dir of directories) {
     const src = path.join(projectDirectory, dir.source);
