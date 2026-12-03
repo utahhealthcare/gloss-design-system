@@ -6,29 +6,46 @@
  * Clickable navigation action card with label and arrow
  */
 
-.gls-quick-link {
+.gls-quick-link,
+a.gls-quick-link {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
     min-height: 50px;
     padding: var(--global-2xsmall-space) 12px var(--global-2xsmall-space) var(--global-small-space);
-    background-color: var(--gls-color-reference-neutral-0);
+    background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
     border-radius: var(--border-rounded-lg);
-    color: var(--color-sand-950);
-    text-decoration: none;
+    color: var(--color-sand-950, #22201d) !important;
+    text-decoration: none !important;
     box-sizing: border-box;
     transition: box-shadow 200ms ease;
 
-    &:visited {
-        color: var(--color-sand-950);
+    > *:not(.gls-quick-link-arrow),
+    span:not(.gls-quick-link-arrow) {
+        color: var(--color-sand-950, #22201d) !important;
+    }
+
+    &:visited,
+    &:active {
+        color: var(--color-sand-950, #22201d) !important;
+
+        > *:not(.gls-quick-link-arrow),
+        span:not(.gls-quick-link-arrow) {
+            color: var(--color-sand-950, #22201d) !important;
+        }
     }
 
     @media (hover: hover) {
         &:hover {
-            color: var(--color-sand-950);
+            color: var(--color-sand-950, #22201d) !important;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-            text-decoration: none;
+            text-decoration: none !important;
+
+            > *:not(.gls-quick-link-arrow),
+            span:not(.gls-quick-link-arrow) {
+                color: var(--color-sand-950, #22201d) !important;
+            }
 
             .gls-quick-link-arrow {
                 @include gls-trailing-arrow-active;
@@ -39,6 +56,12 @@
     &:focus-visible {
         outline: 2px solid var(--gls-color-reference-focus);
         outline-offset: 2px;
+        color: var(--color-sand-950, #22201d) !important;
+
+        > *:not(.gls-quick-link-arrow),
+        span:not(.gls-quick-link-arrow) {
+            color: var(--color-sand-950, #22201d) !important;
+        }
 
         .gls-quick-link-arrow {
             @include gls-trailing-arrow-active;
@@ -48,6 +71,33 @@
     &:active {
         .gls-quick-link-arrow {
             @include gls-trailing-arrow-active;
+        }
+    }
+}
+
+// Inverted ancestor container override (ensures card remains white with dark text inside .gls-section-granite or :--inverse)
+:is(:--inverse, .gls-section-granite, .gls-section-primary, .gls-section-tertiary, .gls-light) {
+    a.gls-quick-link,
+    .gls-quick-link {
+        background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
+        color: var(--color-sand-950, #22201d) !important;
+
+        > *:not(.gls-quick-link-arrow),
+        span:not(.gls-quick-link-arrow) {
+            color: var(--color-sand-950, #22201d) !important;
+        }
+
+        &:hover,
+        &:focus,
+        &:active,
+        &:visited {
+            background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
+            color: var(--color-sand-950, #22201d) !important;
+
+            > *:not(.gls-quick-link-arrow),
+            span:not(.gls-quick-link-arrow) {
+                color: var(--color-sand-950, #22201d) !important;
+            }
         }
     }
 }
