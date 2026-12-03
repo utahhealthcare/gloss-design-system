@@ -26,7 +26,7 @@
     .gls-h4,
     .gls-h5,
     .gls-h6 {
-        color: var(--gls-heading-color, var(--global-emphasis-color, #22201d));
+        color: var(--gls-heading-color, var(--global-emphasis-color));
     }
 
     // Light background variants explicitly enforce dark headings even inside inverted parent sections
@@ -47,7 +47,7 @@
         .gls-h4,
         .gls-h5,
         .gls-h6 {
-            color: var(--gls-heading-color, var(--global-emphasis-color, #22201d)) !important;
+            color: var(--gls-heading-color, var(--global-emphasis-color));
         }
     }
 
@@ -71,7 +71,7 @@
         .gls-h4,
         .gls-h5,
         .gls-h6 {
-            color: var(--global-inverse-color, #ffffff) !important;
+            color: var(--global-inverse-color);
         }
     }
 }
@@ -95,7 +95,7 @@
         .gls-h4,
         .gls-h5,
         .gls-h6 {
-            color: var(--gls-heading-color, var(--global-emphasis-color, #22201d)) !important;
+            color: var(--gls-heading-color, var(--global-emphasis-color));
         }
     }
 }

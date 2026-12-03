@@ -6,46 +6,30 @@
  * Clickable navigation action card with label and arrow
  */
 
-.gls-quick-link,
-a.gls-quick-link {
+.gls-quick-link {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
     min-height: 50px;
     padding: var(--global-2xsmall-space) 12px var(--global-2xsmall-space) var(--global-small-space);
-    background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
+    background-color: var(--gls-color-reference-neutral-0);
     border-radius: var(--border-rounded-lg);
-    color: var(--color-sand-950, #22201d) !important;
-    text-decoration: none !important;
+    color: var(--color-sand-950);
+    text-decoration: none;
     box-sizing: border-box;
     transition: box-shadow 200ms ease;
 
-    > *:not(.gls-quick-link-arrow),
-    span:not(.gls-quick-link-arrow) {
-        color: var(--color-sand-950, #22201d) !important;
-    }
-
     &:visited,
     &:active {
-        color: var(--color-sand-950, #22201d) !important;
-
-        > *:not(.gls-quick-link-arrow),
-        span:not(.gls-quick-link-arrow) {
-            color: var(--color-sand-950, #22201d) !important;
-        }
+        color: var(--color-sand-950);
     }
 
     @media (hover: hover) {
         &:hover {
-            color: var(--color-sand-950, #22201d) !important;
+            color: var(--color-sand-950);
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-            text-decoration: none !important;
-
-            > *:not(.gls-quick-link-arrow),
-            span:not(.gls-quick-link-arrow) {
-                color: var(--color-sand-950, #22201d) !important;
-            }
+            text-decoration: none;
 
             .gls-quick-link-arrow {
                 @include gls-trailing-arrow-active;
@@ -56,12 +40,7 @@ a.gls-quick-link {
     &:focus-visible {
         outline: 2px solid var(--gls-color-reference-focus);
         outline-offset: 2px;
-        color: var(--color-sand-950, #22201d) !important;
-
-        > *:not(.gls-quick-link-arrow),
-        span:not(.gls-quick-link-arrow) {
-            color: var(--color-sand-950, #22201d) !important;
-        }
+        color: var(--color-sand-950);
 
         .gls-quick-link-arrow {
             @include gls-trailing-arrow-active;
@@ -75,28 +54,43 @@ a.gls-quick-link {
     }
 }
 
-// Inverted ancestor container override (ensures card remains white with dark text inside .gls-section-granite or :--inverse)
+// Inverted ancestor container override (ensures card remains white with dark text and red arrow inside .gls-section-granite or :--inverse)
 :is(:--inverse, .gls-section-granite, .gls-section-primary, .gls-section-tertiary, .gls-light) {
     a.gls-quick-link,
     .gls-quick-link {
-        background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
-        color: var(--color-sand-950, #22201d) !important;
+        background-color: var(--gls-color-reference-neutral-0);
+        color: var(--color-sand-950);
 
+        .gls-text-emphasis,
         > *:not(.gls-quick-link-arrow),
         span:not(.gls-quick-link-arrow) {
-            color: var(--color-sand-950, #22201d) !important;
+            color: var(--color-sand-950);
+        }
+
+        .gls-quick-link-arrow,
+        .gls-quick-link-arrow svg,
+        .gls-quick-link-arrow [gls-icon] {
+            color: var(--gls-color-reference-brand-primary) !important;
+            stroke: var(--gls-color-reference-brand-primary) !important;
         }
 
         &:hover,
         &:focus,
         &:active,
         &:visited {
-            background-color: var(--gls-color-reference-neutral-0, #ffffff) !important;
-            color: var(--color-sand-950, #22201d) !important;
+            color: var(--color-sand-950);
 
+            .gls-text-emphasis,
             > *:not(.gls-quick-link-arrow),
             span:not(.gls-quick-link-arrow) {
-                color: var(--color-sand-950, #22201d) !important;
+                color: var(--color-sand-950);
+            }
+
+            .gls-quick-link-arrow,
+            .gls-quick-link-arrow svg,
+            .gls-quick-link-arrow [gls-icon] {
+                color: var(--gls-color-reference-brand-primary) !important;
+                stroke: var(--gls-color-reference-brand-primary) !important;
             }
         }
     }
@@ -104,14 +98,17 @@ a.gls-quick-link {
 
 /*
  * Forward arrow indicator pinned to the right
- * Adopts brand primary red (#BE0000) with animated extending arrow on hover
+ * Adopts brand primary red with animated extending arrow on hover
  */
 .gls-quick-link-arrow {
     @include gls-trailing-arrow($size: 1.25em);
     color: var(--gls-color-reference-brand-primary) !important;
     flex-shrink: 0;
 
+    [gls-icon],
+    .gls-icon,
     svg {
+        color: var(--gls-color-reference-brand-primary) !important;
         stroke: var(--gls-color-reference-brand-primary) !important;
     }
 }
