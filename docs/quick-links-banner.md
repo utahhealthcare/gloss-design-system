@@ -28,28 +28,8 @@ The Quick Links Banner component combines an outer container, responsive content
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Find a Doctor</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Find a Doctor</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -65,100 +45,20 @@ The Quick Links Banner component combines an outer container, responsive content
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Find a Doctor</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Find a Doctor</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Locations &amp; Directions</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Locations &amp; Directions</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Patient Portal (MyChart)</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Patient Portal (MyChart)</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Pay a Bill</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Pay a Bill</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -178,100 +78,20 @@ The Quick Links Banner component combines an outer container, responsive content
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Find a Doctor</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Find a Doctor</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Locations &amp; Directions</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Locations &amp; Directions</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Patient Portal (MyChart)</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Patient Portal (MyChart)</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Pay a Bill</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Pay a Bill</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -305,76 +125,16 @@ Below 960px, a 3-link banner collapses to a single column to prevent a lone orph
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Primary Care</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Primary Care</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Cardiology &amp; Heart Health</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Cardiology &amp; Heart Health</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Cancer Care (Huntsman)</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Cancer Care (Huntsman)</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -390,76 +150,16 @@ Below 960px, a 3-link banner collapses to a single column to prevent a lone orph
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Primary Care</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Primary Care</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Cardiology &amp; Heart Health</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Cardiology &amp; Heart Health</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Cancer Care (Huntsman)</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Cancer Care (Huntsman)</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -479,52 +179,12 @@ A 2-link banner displays as a single column on mobile (< 640px) and side-by-side
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Urgent Care Wait Times</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Urgent Care Wait Times</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Emergency Department Locations</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Emergency Department Locations</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -540,52 +200,12 @@ A 2-link banner displays as a single column on mobile (< 640px) and side-by-side
         <div class="gls-link-grid">
             <div class="gls-link-grid-inner">
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Urgent Care Wait Times</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Urgent Care Wait Times</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
                 <a class="gls-quick-link" href="#">
-                    <span class="gls-text-bold">Emergency Department Locations</span>
-                    <span class="gls-quick-link-arrow" aria-hidden="true">
-                        <svg
-                            width="20"
-                            height="20"
-                            viewBox="0 0 20 20"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                        >
-                            <line
-                                x1="3.47"
-                                y1="10"
-                                x2="15.47"
-                                y2="10"
-                                stroke-width="1.5"
-                            />
-                            <polyline
-                                points="11.98 13.84 15.82 10 11.98 6.16"
-                                stroke-width="1.5"
-                            />
-                        </svg>
-                    </span>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Emergency Department Locations</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
                 </a>
             </div>
         </div>
@@ -644,20 +264,9 @@ Individual quick links use the `.gls-quick-link` class on an `<a>` element. Each
         </span>
     </a>
     <a class="gls-quick-link" href="#">
-        <span>Longer action card label that wraps gracefully across multiple lines</span>
-        <span class="gls-quick-link-arrow" aria-hidden="true">
-            <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-            >
-                <line x1="3.47" y1="10" x2="15.47" y2="10" stroke-width="1.5" />
-                <polyline points="11.98 13.84 15.82 10 11.98 6.16" stroke-width="1.5" />
-            </svg>
-        </span>
-    </a>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Longer action card label that wraps gracefully across multiple lines</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
+                </a>
 </div>
 </div>
 
@@ -679,20 +288,9 @@ Individual quick links use the `.gls-quick-link` class on an `<a>` element. Each
         </span>
     </a>
     <a class="gls-quick-link" href="#">
-        <span>Longer action card label that wraps gracefully across multiple lines</span>
-        <span class="gls-quick-link-arrow" aria-hidden="true">
-            <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-            >
-                <line x1="3.47" y1="10" x2="15.47" y2="10" stroke-width="1.5" />
-                <polyline points="11.98 13.84 15.82 10 11.98 6.16" stroke-width="1.5" />
-            </svg>
-        </span>
-    </a>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Longer action card label that wraps gracefully across multiple lines</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
+                </a>
 </div>
 ```
 
@@ -721,53 +319,13 @@ When `.gls-quick-links-banner` with `.gls-background-granite-300` (or any light 
                 <div class="gls-link-grid">
                     <div class="gls-link-grid-inner">
                         <a class="gls-quick-link" href="#">
-                            <span class="gls-text-bold">Find a Doctor</span>
-                            <span class="gls-quick-link-arrow" aria-hidden="true">
-                                <svg
-                                    width="20"
-                                    height="20"
-                                    viewBox="0 0 20 20"
-                                    fill="none"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                >
-                                    <line
-                                        x1="3.47"
-                                        y1="10"
-                                        x2="15.47"
-                                        y2="10"
-                                        stroke-width="1.5"
-                                    />
-                                    <polyline
-                                        points="11.98 13.84 15.82 10 11.98 6.16"
-                                        stroke-width="1.5"
-                                    />
-                                </svg>
-                            </span>
-                        </a>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Find a Doctor</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
+                </a>
                         <a class="gls-quick-link" href="#">
-                            <span class="gls-text-bold">Locations &amp; Directions</span>
-                            <span class="gls-quick-link-arrow" aria-hidden="true">
-                                <svg
-                                    width="20"
-                                    height="20"
-                                    viewBox="0 0 20 20"
-                                    fill="none"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                >
-                                    <line
-                                        x1="3.47"
-                                        y1="10"
-                                        x2="15.47"
-                                        y2="10"
-                                        stroke-width="1.5"
-                                    />
-                                    <polyline
-                                        points="11.98 13.84 15.82 10 11.98 6.16"
-                                        stroke-width="1.5"
-                                    />
-                                </svg>
-                            </span>
-                        </a>
+                    <span class="gls-text-emphasis gls-text-semibold gls-text-break">Locations &amp; Directions</span>
+                    <span class="gls-quick-link-arrow" gls-icon="icon: arrow-right; ratio: 1.25" aria-hidden="true"></span>
+                </a>
                     </div>
                 </div>
             </div>
