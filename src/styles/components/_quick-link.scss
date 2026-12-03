@@ -20,7 +20,8 @@
     box-sizing: border-box;
     transition: box-shadow 200ms ease;
 
-    &:visited {
+    &:visited,
+    &:active {
         color: var(--color-sand-950);
     }
 
@@ -39,6 +40,7 @@
     &:focus-visible {
         outline: 2px solid var(--gls-color-reference-focus);
         outline-offset: 2px;
+        color: var(--color-sand-950);
 
         .gls-quick-link-arrow {
             @include gls-trailing-arrow-active;
@@ -52,16 +54,61 @@
     }
 }
 
+// Inverted ancestor container override (ensures card remains white with dark text and red arrow inside .gls-section-granite or :--inverse)
+:is(:--inverse, .gls-section-granite, .gls-section-primary, .gls-section-tertiary, .gls-light) {
+    a.gls-quick-link,
+    .gls-quick-link {
+        background-color: var(--gls-color-reference-neutral-0);
+        color: var(--color-sand-950);
+
+        .gls-text-emphasis,
+        > *:not(.gls-quick-link-arrow),
+        span:not(.gls-quick-link-arrow) {
+            color: var(--color-sand-950);
+        }
+
+        .gls-quick-link-arrow,
+        .gls-quick-link-arrow svg,
+        .gls-quick-link-arrow [gls-icon] {
+            color: var(--gls-color-reference-brand-primary) !important;
+            stroke: var(--gls-color-reference-brand-primary) !important;
+        }
+
+        &:hover,
+        &:focus,
+        &:active,
+        &:visited {
+            color: var(--color-sand-950);
+
+            .gls-text-emphasis,
+            > *:not(.gls-quick-link-arrow),
+            span:not(.gls-quick-link-arrow) {
+                color: var(--color-sand-950);
+            }
+
+            .gls-quick-link-arrow,
+            .gls-quick-link-arrow svg,
+            .gls-quick-link-arrow [gls-icon] {
+                color: var(--gls-color-reference-brand-primary) !important;
+                stroke: var(--gls-color-reference-brand-primary) !important;
+            }
+        }
+    }
+}
+
 /*
  * Forward arrow indicator pinned to the right
- * Adopts brand primary red (#BE0000) with animated extending arrow on hover
+ * Adopts brand primary red with animated extending arrow on hover
  */
 .gls-quick-link-arrow {
     @include gls-trailing-arrow($size: 1.25em);
     color: var(--gls-color-reference-brand-primary) !important;
     flex-shrink: 0;
 
+    [gls-icon],
+    .gls-icon,
     svg {
+        color: var(--gls-color-reference-brand-primary) !important;
         stroke: var(--gls-color-reference-brand-primary) !important;
     }
 }
