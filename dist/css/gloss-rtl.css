@@ -17659,10 +17659,13 @@ iframe[data-gls-cover] {
   --base-h3-letter-spacing: -0.01em;
   --base-h4-font-size: var(--heading-medium-font-size);
   --base-h4-line-height: 1.3;
+  --base-h4-letter-spacing: normal;
   --base-h5-font-size: var(--heading-small-font-size);
   --base-h5-line-height: 1.4;
+  --base-h5-letter-spacing: normal;
   --base-h6-font-size: var(--heading-base-font-size);
   --base-h6-line-height: 1.4;
+  --base-h6-letter-spacing: normal;
   --base-list-padding-left: 30px;
   --base-list-marker-color: var(--color-red-800);
   --base-hr-margin-vertical: var(--global-small-space);
@@ -18044,18 +18047,21 @@ h4,
 .gls-h4 {
   font-size: var(--base-h4-font-size);
   line-height: var(--base-h4-line-height);
+  letter-spacing: var(--base-h4-letter-spacing);
 }
 
 h5,
 .gls-h5 {
   font-size: var(--base-h5-font-size);
   line-height: var(--base-h5-line-height);
+  letter-spacing: var(--base-h5-letter-spacing);
 }
 
 h6,
 .gls-h6 {
   font-size: var(--base-h6-font-size);
   line-height: var(--base-h6-line-height);
+  letter-spacing: var(--base-h6-letter-spacing);
 }
 
 /* Lists
