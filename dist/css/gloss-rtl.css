@@ -707,15 +707,15 @@
   --heading-3xlarge-font-size: 2.5rem;
   --heading-4xlarge-font-size: 2.75rem;
   --heading-5xlarge-font-size: 3.25rem;
-  --heading-base-line-height: 1.2;
-  --heading-small-line-height: 1.2;
-  --heading-medium-line-height: 1.2;
-  --heading-large-line-height: 1.15;
-  --heading-xlarge-line-height: 1.2;
+  --heading-base-line-height: 1.4;
+  --heading-small-line-height: 1.4;
+  --heading-medium-line-height: 1.4;
+  --heading-large-line-height: 1.3;
+  --heading-xlarge-line-height: 1.3;
   --heading-2xlarge-line-height: 1.2;
   --heading-3xlarge-line-height: 1.2;
   --heading-4xlarge-line-height: 1.2;
-  --heading-5xlarge-line-height: 1;
+  --heading-5xlarge-line-height: 1.2;
   /* Short aliases */
   --heading-sm-font-size: var(--heading-small-font-size);
   --heading-md-font-size: var(--heading-medium-font-size);
@@ -1317,7 +1317,7 @@ h6, .gls-h6,
 .gls-heading-3xlarge {
   margin: 0 0 16px 0;
   font-family: var(--gls-font-family-heading);
-  font-weight: 400;
+  font-weight: 700;
   color: rgba(0, 0, 0, 0.9);
   text-transform: none;
 }
@@ -17644,23 +17644,34 @@ iframe[data-gls-cover] {
   --base-margin-vertical: var(--global-small-space);
   --base-heading-font-family: var(--gls-font-family-heading);
   --base-heading-font-feature-settings: var(--gls-font-feature-settings-heading, normal);
-  --base-heading-font-weight: var(--global-regular-font-weight);
+  --base-heading-font-weight: var(--global-bold-font-weight, 700);
   --base-heading-color: var(--global-emphasis-color, black);
   --base-heading-text-transform: none;
   --base-heading-margin-top: var(--global-large-space);
   --base-h1-font-size: var(--heading-2xlarge-font-size);
-  --base-h1-line-height: var(--heading-2xlarge-line-height);
+  --base-h1-line-height: 1.2;
+  --base-h1-letter-spacing: -0.01em;
+  --base-h1-font-weight: var(--global-bold-font-weight, 700);
   --base-h2-font-size: var(--heading-xlarge-font-size);
-  --base-h2-line-height: var(--heading-xlarge-line-height);
+  --base-h2-line-height: 1.2;
   --base-h2-letter-spacing: -0.01em;
+  --base-h2-font-weight: var(--global-bold-font-weight, 700);
   --base-h3-font-size: var(--heading-large-font-size);
-  --base-h3-line-height: var(--heading-large-line-height);
+  --base-h3-line-height: 1.3;
+  --base-h3-letter-spacing: -0.01em;
+  --base-h3-font-weight: var(--global-bold-font-weight, 700);
   --base-h4-font-size: var(--heading-medium-font-size);
-  --base-h4-line-height: var(--heading-medium-line-height);
+  --base-h4-line-height: 1.3;
+  --base-h4-letter-spacing: 0;
+  --base-h4-font-weight: var(--global-bold-font-weight, 700);
   --base-h5-font-size: var(--heading-small-font-size);
-  --base-h5-line-height: var(--heading-small-line-height);
+  --base-h5-line-height: 1.4;
+  --base-h5-letter-spacing: 0;
+  --base-h5-font-weight: var(--global-bold-font-weight, 700);
   --base-h6-font-size: var(--heading-base-font-size);
-  --base-h6-line-height: var(--heading-base-line-height);
+  --base-h6-line-height: 1.4;
+  --base-h6-letter-spacing: 0;
+  --base-h6-font-weight: var(--global-bold-font-weight, 700);
   --base-list-padding-left: 30px;
   --base-list-marker-color: var(--color-red-800);
   --base-hr-margin-vertical: var(--global-small-space);
@@ -17699,30 +17710,22 @@ iframe[data-gls-cover] {
 
 @media (min-width: 640px) {
   :root {
+    --base-h1-font-size: var(--heading-4xlarge-font-size);
     --base-h2-font-size: var(--heading-2xlarge-font-size);
-    --base-h2-line-height: var(--heading-2xlarge-line-height);
+    --base-h3-font-size: var(--heading-xlarge-font-size);
+    --base-h4-font-size: var(--heading-large-font-size);
+    --base-h5-font-size: var(--heading-medium-font-size);
+    --base-h6-font-size: var(--heading-small-font-size);
   }
 }
 @media (min-width: 960px) {
   :root {
-    --base-h1-font-size: var(--heading-4xlarge-font-size);
-    --base-h1-line-height: var(--heading-4xlarge-line-height);
-    --base-h2-font-size: var(--heading-4xlarge-font-size);
-    --base-h2-line-height: var(--heading-4xlarge-line-height);
-    --base-h3-font-size: var(--heading-xlarge-font-size);
-    --base-h3-line-height: var(--heading-xlarge-line-height);
-    --base-h4-font-size: var(--heading-large-font-size);
-    --base-h4-line-height: var(--heading-large-line-height);
-    --base-h5-font-size: var(--heading-medium-font-size);
-    --base-h5-line-height: var(--heading-medium-line-height);
-    --base-h6-font-size: var(--heading-small-font-size);
-    --base-h6-line-height: var(--heading-small-line-height);
-  }
-}
-@media (min-width: 1200px) {
-  :root {
     --base-h1-font-size: var(--heading-5xlarge-font-size);
-    --base-h1-line-height: var(--heading-5xlarge-line-height);
+    --base-h2-font-size: var(--heading-4xlarge-font-size);
+    --base-h3-font-size: var(--heading-xlarge-font-size);
+    --base-h4-font-size: var(--heading-large-font-size);
+    --base-h5-font-size: var(--heading-medium-font-size);
+    --base-h6-font-size: var(--heading-small-font-size);
   }
 }
 /* stylelint-enable */
@@ -18029,13 +18032,15 @@ h1,
 .gls-h1 {
   font-size: var(--base-h1-font-size);
   line-height: var(--base-h1-line-height);
+  font-weight: var(--base-h1-font-weight, 700);
+  letter-spacing: var(--base-h1-letter-spacing, -0.01em);
 }
 
 h2,
 .gls-h2 {
-  font-weight: 700;
   font-size: var(--base-h2-font-size);
   line-height: var(--base-h2-line-height);
+  font-weight: var(--base-h2-font-weight, 700);
   letter-spacing: var(--base-h2-letter-spacing, -0.01em);
 }
 
@@ -18043,24 +18048,32 @@ h3,
 .gls-h3 {
   font-size: var(--base-h3-font-size);
   line-height: var(--base-h3-line-height);
+  font-weight: var(--base-h3-font-weight, 700);
+  letter-spacing: var(--base-h3-letter-spacing, -0.01em);
 }
 
 h4,
 .gls-h4 {
   font-size: var(--base-h4-font-size);
   line-height: var(--base-h4-line-height);
+  font-weight: var(--base-h4-font-weight, 700);
+  letter-spacing: var(--base-h4-letter-spacing, 0);
 }
 
 h5,
 .gls-h5 {
   font-size: var(--base-h5-font-size);
   line-height: var(--base-h5-line-height);
+  font-weight: var(--base-h5-font-weight, 700);
+  letter-spacing: var(--base-h5-letter-spacing, 0);
 }
 
 h6,
 .gls-h6 {
   font-size: var(--base-h6-font-size);
   line-height: var(--base-h6-line-height);
+  font-weight: var(--base-h6-font-weight, 700);
+  letter-spacing: var(--base-h6-letter-spacing, 0);
 }
 
 /* Lists
