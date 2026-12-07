@@ -111,7 +111,6 @@ The footer pairs an exploratory diagnostic trigger ("What's Treated") with a hig
             <button
                 type="button"
                 class="gls-info-card-footer-action"
-                onclick="alert('What\'s Treated details coming soon.');"
                 aria-haspopup="dialog"
             >
                 <span class="gls-info-card-footer-action-icon" gls-icon="icon: info; ratio: 1" aria-hidden="true"></span>
@@ -168,7 +167,6 @@ The footer pairs an exploratory diagnostic trigger ("What's Treated") with a hig
         <button
             type="button"
             class="gls-info-card-footer-action"
-            onclick="alert('What\'s Treated details coming soon.');"
             aria-haspopup="dialog"
         >
             <span class="gls-info-card-footer-action-icon" gls-icon="icon: info; ratio: 1" aria-hidden="true"></span>
