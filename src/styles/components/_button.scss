@@ -44,6 +44,8 @@
 
     // Text variant: animated underline on the label only so it doesn't span under the icon
     &.gls-button-text {
+        text-decoration: none;
+
         &::before {
             content: none;
         }
@@ -53,6 +55,7 @@
         .gls-button-label {
             position: relative;
             display: inline-block;
+            text-decoration: none;
 
             &::before {
                 content: '';
@@ -66,15 +69,21 @@
         }
 
         &:hover:not(:disabled):not([aria-disabled='true']) {
-            .gls-button-label::before {
-                right: 0;
+            text-decoration: none;
+
+            .gls-button-label {
+                text-decoration: none;
+
+                &::before {
+                    right: 0;
+                }
             }
         }
     }
 
     // Link variant / standard text-decoration: underline label only, not the icon
     &.gls-button-link,
-    &[class*='gls-link'] {
+    &[class*='gls-link']:not(.gls-button-text):not(.gls-link-stretched) {
         text-decoration: none;
 
         &:hover:not(:disabled):not([aria-disabled='true']) {
@@ -295,7 +304,8 @@
         .gls-card-muted,
         .gls-card-primary-light,
         .gls-card-secondary-light,
-        .gls-stat-card:not(.gls-stat-card-granite)
+        .gls-stat-card:not(.gls-stat-card-granite),
+        .gls-info-card
     ):not(.gls-stat-card-granite, .gls-stat-card-granite *) {
     .gls-button.gls-button-primary {
         background-color: var(--color-primary);
@@ -358,6 +368,9 @@
 .gls-card:focus-within,
 .gls-card:active,
 .gls-card.gls-active,
+.gls-info-card:hover,
+.gls-info-card:focus-within,
+.gls-info-card:active,
 .gls-story-card:hover,
 .gls-story-card:focus-within,
 .gls-story-card:active,
@@ -370,6 +383,10 @@
         .gls-button-icon-trailing {
             @include gls-trailing-arrow-active;
         }
+    }
+
+    .gls-trailing-arrow {
+        @include gls-trailing-arrow-active;
     }
 }
 

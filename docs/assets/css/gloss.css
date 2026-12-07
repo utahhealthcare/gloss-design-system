@@ -5057,6 +5057,24 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary.gls-card-body,
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
 .gls-overlay-primary)) .gls-card-default,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
@@ -5384,6 +5402,258 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
 .gls-overlay-primary)) .gls-stat-card:not(.gls-stat-card-granite) .gls-card-title,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h1,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h2,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h3,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h4,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h5,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card h6,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h1,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h2,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h3,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h4,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h5,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-h6,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card [class*=gls-heading-],
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-card-title,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -6681,6 +6951,24 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary.gls-card-body,
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card p,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
 .gls-overlay-primary)) .gls-card-default p,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
@@ -6792,6 +7080,42 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
 .gls-overlay-primary)) .gls-stat-card:not(.gls-stat-card-granite) .gls-link,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card a:not(.gls-button),
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-link,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -7045,6 +7369,78 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
 .gls-overlay-primary)) .gls-stat-card:not(.gls-stat-card-granite) .gls-link:focus,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card a:not(.gls-button):hover,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card a:not(.gls-button):focus,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-link:hover,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-link:focus,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -7460,6 +7856,42 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary.gls-card-body,
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card hr,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-hr,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
 .gls-overlay-primary)) .gls-card-default hr,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
@@ -7660,6 +8092,24 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary.gls-card-body,
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-list-bullet > ::before,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
 .gls-overlay-primary)) .gls-card-default .gls-list-bullet > ::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
@@ -7753,6 +8203,24 @@ select.gls-form-width-xsmall {
 .gls-card-tertiary > :not([class*='gls-card-media']),
 .gls-stat-card-granite,
 .gls-overlay-primary)) .gls-stat-card:not(.gls-stat-card-granite),
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -18989,12 +19457,18 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
   transform: translateX(0) scaleX(0.7);
   opacity: 1;
 }
+.gls-button.gls-button-text {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
 .gls-button.gls-button-text::before {
   content: none;
 }
 .gls-button.gls-button-text .gls-button-label {
   position: relative;
   display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
 }
 .gls-button.gls-button-text .gls-button-label::before {
   content: "";
@@ -19005,18 +19479,26 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
   border-bottom: 0.1em solid var(--color-primary, currentColor);
   transition: right 0.3s ease-out;
 }
+.gls-button.gls-button-text:hover:not(:disabled):not([aria-disabled=true]) {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-button.gls-button-text:hover:not(:disabled):not([aria-disabled=true]) .gls-button-label {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
 .gls-button.gls-button-text:hover:not(:disabled):not([aria-disabled=true]) .gls-button-label::before {
   right: 0;
 }
-.gls-button.gls-button-link, .gls-button[class*=gls-link] {
+.gls-button.gls-button-link, .gls-button[class*=gls-link]:not(.gls-button-text):not(.gls-link-stretched) {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
-.gls-button.gls-button-link:hover:not(:disabled):not([aria-disabled=true]), .gls-button[class*=gls-link]:hover:not(:disabled):not([aria-disabled=true]) {
+.gls-button.gls-button-link:hover:not(:disabled):not([aria-disabled=true]), .gls-button[class*=gls-link]:not(.gls-button-text):not(.gls-link-stretched):hover:not(:disabled):not([aria-disabled=true]) {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
-.gls-button.gls-button-link:hover:not(:disabled):not([aria-disabled=true]) .gls-button-label, .gls-button[class*=gls-link]:hover:not(:disabled):not([aria-disabled=true]) .gls-button-label {
+.gls-button.gls-button-link:hover:not(:disabled):not([aria-disabled=true]) .gls-button-label, .gls-button[class*=gls-link]:not(.gls-button-text):not(.gls-link-stretched):hover:not(:disabled):not([aria-disabled=true]) .gls-button-label {
   -webkit-text-decoration: underline;
   text-decoration: underline;
 }
@@ -21049,7 +21531,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary {
   background-color: var(--color-primary);
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.3);
@@ -21076,7 +21559,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21099,7 +21583,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21122,7 +21607,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21145,7 +21631,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon-trailing {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary .gls-button-icon-trailing {
   color: #ffffff !important;
 }
 :is(:is(.gls-light,
@@ -21170,7 +21657,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover, :is(:is(.gls-light,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover, :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
 .gls-section-tertiary:not(.gls-preserve-color),
@@ -21192,7 +21680,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus {
   background-color: var(--color-primary-hover);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.5);
@@ -21219,7 +21708,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21242,7 +21732,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21265,7 +21756,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21288,7 +21780,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon-trailing, :is(:is(.gls-light,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:hover .gls-button-icon-trailing, :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
 .gls-section-tertiary:not(.gls-preserve-color),
@@ -21310,7 +21803,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21333,7 +21827,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21356,7 +21851,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21379,7 +21875,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon-trailing {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-primary:focus .gls-button-icon-trailing {
   color: #ffffff !important;
 }
 :is(:is(.gls-light,
@@ -21404,7 +21901,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21427,7 +21925,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21450,7 +21949,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21473,7 +21973,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21496,7 +21997,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21519,7 +22021,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link {
   color: var(--color-sand-950, #22201d);
 }
 :is(:is(.gls-light,
@@ -21544,7 +22047,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21567,7 +22071,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21590,7 +22095,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21613,7 +22119,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21636,7 +22143,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-label,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-label,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21659,7 +22167,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-label {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-label {
   color: var(--color-sand-950, #22201d);
 }
 :is(:is(.gls-light,
@@ -21684,7 +22193,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21707,7 +22217,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21730,7 +22241,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21753,7 +22265,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-trailing-arrow,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-trailing-arrow,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21776,7 +22289,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21799,7 +22313,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21822,7 +22337,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21845,7 +22361,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-trailing-arrow,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-trailing-arrow,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21868,7 +22385,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21891,7 +22409,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21914,7 +22433,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21937,7 +22457,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-trailing-arrow,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-trailing-arrow,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21960,7 +22481,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -21983,7 +22505,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22006,7 +22529,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22029,7 +22553,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-trailing-arrow,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-trailing-arrow,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22052,7 +22577,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22075,7 +22601,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22098,7 +22625,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22121,7 +22649,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-trailing-arrow,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-trailing-arrow,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22144,7 +22673,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22167,7 +22697,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-leading,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-leading,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22190,7 +22721,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-trailing,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-trailing,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22213,7 +22745,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-trailing-arrow {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-trailing-arrow {
   color: var(--color-primary) !important;
 }
 :is(:is(.gls-light,
@@ -22238,7 +22771,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22261,7 +22795,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22284,7 +22819,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22307,7 +22843,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-trailing-arrow svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text .gls-trailing-arrow svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22330,7 +22867,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22353,7 +22891,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22376,7 +22915,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22399,7 +22939,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-trailing-arrow svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link .gls-trailing-arrow svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22422,7 +22963,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22445,7 +22987,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22468,7 +23011,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22491,7 +23035,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-trailing-arrow svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default .gls-trailing-arrow svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22514,7 +23059,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22537,7 +23083,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22560,7 +23107,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22583,7 +23131,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-trailing-arrow svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline .gls-trailing-arrow svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22606,7 +23155,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22629,7 +23179,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22652,7 +23203,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22675,7 +23227,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-trailing-arrow svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing .gls-trailing-arrow svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22698,7 +23251,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22721,7 +23275,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-leading svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-leading svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22744,7 +23299,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-trailing svg,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-button-icon-trailing svg,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22767,7 +23323,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-trailing-arrow svg {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link .gls-trailing-arrow svg {
   stroke: var(--color-primary) !important;
 }
 :is(:is(.gls-light,
@@ -22792,7 +23349,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text.gls-button-text .gls-button-label::before,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-text.gls-button-text .gls-button-label::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22815,7 +23373,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link.gls-button-text .gls-button-label::before,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-link.gls-button-text .gls-button-label::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22838,7 +23397,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default.gls-button-text .gls-button-label::before,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-default.gls-button-text .gls-button-label::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22861,7 +23421,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline.gls-button-text .gls-button-label::before,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-outline.gls-button-text .gls-button-label::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22884,7 +23445,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing.gls-button-text .gls-button-label::before,
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-button.gls-button-arrow-trailing.gls-button-text .gls-button-label::before,
 :is(:is(.gls-light,
 .gls-section-primary:not(.gls-preserve-color),
 
@@ -22907,7 +23469,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link.gls-button-text .gls-button-label::before {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card):not(.gls-stat-card-granite):not(.gls-stat-card-granite *) .gls-link.gls-button-text .gls-button-label::before {
   border-bottom-color: var(--color-primary);
 }
 
@@ -22923,6 +23486,15 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card.gls-active .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg polyline,
 .gls-card.gls-active .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
 .gls-card.gls-active .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:hover .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg polyline,
+.gls-info-card:hover .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:hover .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:focus-within .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg polyline,
+.gls-info-card:focus-within .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:focus-within .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:active .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg polyline,
+.gls-info-card:active .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
+.gls-info-card:active .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
 .gls-story-card:hover .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg polyline,
 .gls-story-card:hover .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
 .gls-story-card:hover .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg polyline,
@@ -22955,6 +23527,15 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card.gls-active .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
 .gls-card.gls-active .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
 .gls-card.gls-active .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:hover .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
+.gls-info-card:hover .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:hover .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:focus-within .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
+.gls-info-card:focus-within .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:focus-within .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:active .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
+.gls-info-card:active .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
+.gls-info-card:active .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line,
 .gls-story-card:hover .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
 .gls-story-card:hover .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
 .gls-story-card:hover .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line,
@@ -22973,6 +23554,37 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-link-toggle:active .gls-button.gls-button-arrow-trailing .gls-button-icon-trailing svg line,
 .gls-link-toggle:active .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]) .gls-button-icon-trailing svg line,
 .gls-link-toggle:active .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]) .gls-button-icon-trailing svg line {
+  transform: translateX(0) scaleX(0.7);
+  opacity: 1;
+}
+.gls-card:hover .gls-trailing-arrow svg polyline,
+.gls-card:focus-within .gls-trailing-arrow svg polyline,
+.gls-card:active .gls-trailing-arrow svg polyline,
+.gls-card.gls-active .gls-trailing-arrow svg polyline,
+.gls-info-card:hover .gls-trailing-arrow svg polyline,
+.gls-info-card:focus-within .gls-trailing-arrow svg polyline,
+.gls-info-card:active .gls-trailing-arrow svg polyline,
+.gls-story-card:hover .gls-trailing-arrow svg polyline,
+.gls-story-card:focus-within .gls-trailing-arrow svg polyline,
+.gls-story-card:active .gls-trailing-arrow svg polyline,
+.gls-link-toggle:hover .gls-trailing-arrow svg polyline,
+.gls-link-toggle:focus-within .gls-trailing-arrow svg polyline,
+.gls-link-toggle:active .gls-trailing-arrow svg polyline {
+  transform: translateX(0) scale(0.9);
+}
+.gls-card:hover .gls-trailing-arrow svg line,
+.gls-card:focus-within .gls-trailing-arrow svg line,
+.gls-card:active .gls-trailing-arrow svg line,
+.gls-card.gls-active .gls-trailing-arrow svg line,
+.gls-info-card:hover .gls-trailing-arrow svg line,
+.gls-info-card:focus-within .gls-trailing-arrow svg line,
+.gls-info-card:active .gls-trailing-arrow svg line,
+.gls-story-card:hover .gls-trailing-arrow svg line,
+.gls-story-card:focus-within .gls-trailing-arrow svg line,
+.gls-story-card:active .gls-trailing-arrow svg line,
+.gls-link-toggle:hover .gls-trailing-arrow svg line,
+.gls-link-toggle:focus-within .gls-trailing-arrow svg line,
+.gls-link-toggle:active .gls-trailing-arrow svg line {
   transform: translateX(0) scaleX(0.7);
   opacity: 1;
 }
@@ -23255,7 +23867,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)) .gls-eyebrow:not(.gls-eyebrow-white) {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card) .gls-eyebrow:not(.gls-eyebrow-white) {
   color: var(--color-primary, #be0000);
 }
 :is(:is(.gls-light,
@@ -23280,7 +23893,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-card-muted,
 .gls-card-primary-light,
 .gls-card-secondary-light,
-.gls-stat-card:not(.gls-stat-card-granite)) .gls-eyebrow:not(.gls-eyebrow-white).gls-eyebrow-muted {
+.gls-stat-card:not(.gls-stat-card-granite),
+.gls-info-card) .gls-eyebrow:not(.gls-eyebrow-white).gls-eyebrow-muted {
   color: var(--global-muted-color, #666666);
 }
 
@@ -23763,6 +24377,532 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
   height: 50%;
   place-self: start end;
   z-index: 1;
+}
+
+.gls-info-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 24px 24px 14px;
+  background-color: var(--color-white, #ffffff);
+  border: 1px solid var(--color-sand-200, #dfdad1);
+  border-radius: var(--border-rounded-lg, 8px);
+  box-shadow: 0 8px 10px -6px rgba(34, 32, 29, 0.1), 0 20px 25px -5px rgba(34, 32, 29, 0.1);
+  color: var(--color-sand-950, #22201d);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.gls-info-card.gls-info-card-clickable {
+  cursor: pointer;
+}
+.gls-info-card.gls-info-card-clickable:hover {
+  border-color: var(--color-sand-300, #cac3b7);
+}
+.gls-info-card:has(.gls-link-stretched:focus-visible) {
+  outline: 2px solid var(--color-primary, #be0000);
+  outline-offset: 2px;
+}
+.gls-info-card .gls-info-card-content {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+.gls-info-card .gls-info-card-title {
+  font-family: var(--gls-font-family-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-sand-950, #22201d);
+  margin: 0;
+}
+.gls-info-card .gls-info-card-text {
+  font-family: var(--gls-font-family-base);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-sand-950, #22201d);
+  margin: 8px 0 0;
+}
+.gls-info-card .gls-info-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.gls-info-card .gls-info-card-action {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  align-items: center;
+  min-height: 50px;
+}
+.gls-info-card .gls-info-card-action .gls-button-text {
+  font-family: var(--gls-font-family-base);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--color-sand-950, #22201d);
+  padding: 0;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-info-card .gls-info-card-action .gls-button-text .gls-button-label {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-info-card .gls-info-card-action .gls-button-text:hover, .gls-info-card .gls-info-card-action .gls-button-text:focus, .gls-info-card .gls-info-card-action .gls-button-text:active {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-info-card .gls-info-card-action .gls-button-text:hover .gls-button-label, .gls-info-card .gls-info-card-action .gls-button-text:focus .gls-button-label, .gls-info-card .gls-info-card-action .gls-button-text:active .gls-button-label {
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-info-card .gls-info-card-action .gls-button-text .gls-trailing-arrow,
+.gls-info-card .gls-info-card-action .gls-button-text .gls-button-icon-trailing {
+  color: var(--color-primary, #be0000);
+  margin-left: 8px;
+}
+.gls-info-card .gls-link-stretched::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  content: "";
+}
+
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card {
+  background-color: var(--color-white, #ffffff);
+  color: var(--color-sand-950, #22201d);
+  border-color: var(--color-sand-200, #dfdad1);
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-info-card-title,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-info-card-text {
+  color: var(--color-sand-950, #22201d);
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-tag {
+  background-color: var(--color-sand-100, #f3efe8);
+  color: var(--color-sand-950, #22201d);
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-info-card-action .gls-button-text {
+  color: var(--color-sand-950, #22201d);
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card .gls-info-card-action .gls-button-text .gls-trailing-arrow {
+  color: var(--color-primary, #be0000);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gls-info-card {
+    transition: none;
+  }
+}
+.gls-info-card-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+}
+.gls-info-card-container .gls-info-card-container-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.gls-info-card-container .gls-info-card-container-title {
+  font-family: var(--gls-font-family-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--color-sand-950, #22201d);
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  margin: 0;
+}
+.gls-info-card-container .gls-info-card-container-intro {
+  font-family: var(--gls-font-family-base);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--color-sand-950, #22201d);
+  max-width: 850px;
+  margin: 0;
+}
+.gls-info-card-container .gls-info-card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.gls-info-card-container .gls-info-card-grid > * {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+}
+.gls-info-card-container .gls-info-card-grid:has(> :nth-child(3):last-child), .gls-info-card-container .gls-info-card-grid.gls-info-card-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 959px) {
+  .gls-info-card-container .gls-info-card-grid:has(> :nth-child(3):last-child), .gls-info-card-container .gls-info-card-grid.gls-info-card-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  .gls-info-card-container .gls-info-card-grid:has(> :nth-child(3):last-child), .gls-info-card-container .gls-info-card-grid.gls-info-card-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+.gls-info-card-container .gls-info-card-grid:has(> :nth-child(2):last-child), .gls-info-card-container .gls-info-card-grid.gls-info-card-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1180px;
+}
+@media (max-width: 639px) {
+  .gls-info-card-container .gls-info-card-grid:has(> :nth-child(2):last-child), .gls-info-card-container .gls-info-card-grid.gls-info-card-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 1199px) {
+  .gls-info-card-container .gls-info-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  .gls-info-card-container .gls-info-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.gls-info-card-container .gls-info-card-container-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  gap: 16px;
+}
+@media (max-width: 959px) {
+  .gls-info-card-container .gls-info-card-container-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+.gls-info-card-container .gls-info-card-footer-action {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: var(--gls-font-family-base);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--color-sand-950, #22201d);
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+.gls-info-card-container .gls-info-card-footer-action .gls-info-card-footer-action-icon {
+  color: var(--color-sand-950, #22201d);
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.gls-info-card-container .gls-info-card-footer-action .gls-info-card-footer-action-icon [gls-icon],
+.gls-info-card-container .gls-info-card-footer-action .gls-info-card-footer-action-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.gls-info-card-container .gls-info-card-footer-action:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+.gls-info-card-container .gls-info-card-footer-action:focus-visible {
+  outline: 2px solid var(--color-primary, #be0000);
+  outline-offset: 4px;
+  border-radius: var(--border-rounded-xs, 2px);
+}
+.gls-info-card-container .gls-info-card-footer-note {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 694px;
+}
+@media (min-width: 960px) {
+  .gls-info-card-container .gls-info-card-footer-note {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
+.gls-info-card-container .gls-info-card-footer-note .gls-info-card-footer-note-icon {
+  color: var(--color-orange-700, #b12d04);
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.gls-info-card-container .gls-info-card-footer-note .gls-info-card-footer-note-icon [gls-icon],
+.gls-info-card-container .gls-info-card-footer-note .gls-info-card-footer-note-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.gls-info-card-container .gls-info-card-footer-note .gls-info-card-footer-note-text {
+  margin: 0;
+  font-family: var(--gls-font-family-base);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-orange-700, #b12d04);
+}
+@media (max-width: 639px) {
+  .gls-info-card-container .gls-info-card-footer-note .gls-info-card-footer-note-text {
+    font-size: 0.875rem;
+  }
+}
+
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-container-title,
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-container-intro {
+  color: #ffffff;
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-footer-action {
+  color: #ffffff;
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-footer-action .gls-info-card-footer-action-icon {
+  color: #ffffff;
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-footer-action:focus-visible {
+  outline-color: #ffffff;
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-footer-note-text {
+  color: var(--color-orange-300, #fcb29b);
+}
+:is(:is(.gls-light,
+.gls-section-primary:not(.gls-preserve-color),
+
+.gls-section-tertiary:not(.gls-preserve-color),
+.gls-section-granite:not(.gls-preserve-color),
+.gls-background-granite-700:not(.gls-preserve-color),
+.gls-background-granite-900:not(.gls-preserve-color),
+.gls-tile-primary:not(.gls-preserve-color),
+
+.gls-tile-tertiary:not(.gls-preserve-color),
+.gls-card-primary.gls-card-body,
+.gls-card-primary > :not([class*='gls-card-media']),
+
+
+.gls-card-tertiary.gls-card-body,
+.gls-card-tertiary > :not([class*='gls-card-media']),
+.gls-stat-card-granite,
+.gls-overlay-primary)) .gls-info-card-container .gls-info-card-footer-note-icon {
+  color: var(--color-orange-300, #fcb29b);
 }
 
 /**
@@ -25045,6 +26185,38 @@ a.gls-social-youtube:active {
   background-color: var(--global-background);
   z-index: 10;
   box-shadow: inset 0 -1px 0 var(--global-border);
+}
+
+.gls-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background-color: var(--color-sand-100, #f3efe8);
+  color: var(--color-sand-950, #22201d);
+  border-radius: var(--border-rounded-md, 6px);
+  font-family: var(--gls-font-family-base);
+  font-size: 1rem;
+  line-height: 1.25;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+.gls-tag .gls-tag-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: inherit;
+}
+.gls-tag .gls-tag-icon [gls-icon],
+.gls-tag .gls-tag-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.gls-tag .gls-tag-label {
+  display: inline;
 }
 
 /*

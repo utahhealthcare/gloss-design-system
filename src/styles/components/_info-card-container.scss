@@ -1,0 +1,223 @@
+// ========================================================================
+// Component: Info Card Container
+// Description: Section container for Info Cards with responsive pair-wrapping
+//              grid, fluid typography header, and governed safety footer.
+// ========================================================================
+
+.gls-info-card-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+
+    .gls-info-card-container-header {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .gls-info-card-container-title {
+        font-family: var(--gls-font-family-heading);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.01em;
+        color: var(--color-sand-950, #22201d);
+        font-size: clamp(1.875rem, 4vw, 2.75rem);
+        margin: 0;
+    }
+
+    .gls-info-card-container-intro {
+        font-family: var(--gls-font-family-base);
+        font-size: 1.25rem;
+        line-height: 1.5;
+        color: var(--color-sand-950, #22201d);
+        max-width: 850px;
+        margin: 0;
+    }
+
+    // Responsive Grid with Default 4 -> 2 -> 1 Pair-Wrapping (Never 3-and-1)
+    .gls-info-card-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px 12px;
+        width: 100%;
+        box-sizing: border-box;
+
+        > * {
+            display: flex;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        // When exactly 3 cards are present:
+        // Desktop (≥960px): 3 equal columns (33.3% each)
+        // Tablet (640-959px): 2-and-1 wrap
+        // Mobile (<640px): 1 column
+        &:has(> :nth-child(3):last-child),
+        &.gls-info-card-grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+
+            @media (max-width: 959px) {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            @media (max-width: 639px) {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        // When exactly 2 cards are present:
+        // Desktop & Tablet (≥640px): 2 equal columns
+        // Mobile (<640px): 1 column
+        &:has(> :nth-child(2):last-child),
+        &.gls-info-card-grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+            max-width: 1180px;
+
+            @media (max-width: 639px) {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        // Default behavior (4 or more cards):
+        // Wide Desktop (≥1200px): 4 columns across
+        // Tablet / Constrained Desktop (640px–1199px): strictly 2 columns per row (2-by-2 pairs)
+        // Mobile (<640px): 1 column stack
+        @media (max-width: 1199px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 639px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    // Footer: Side-by-side on wide screens, stacking before text wraps
+    .gls-info-card-container-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 24px;
+        gap: 16px;
+
+        @media (max-width: 959px) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+        }
+    }
+
+    .gls-info-card-footer-action {
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 0;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        font-family: var(--gls-font-family-base);
+        font-weight: 600;
+        font-size: 1.125rem;
+        line-height: 1.55;
+        color: var(--color-sand-950, #22201d);
+        text-decoration: none;
+
+        .gls-info-card-footer-action-icon {
+            color: var(--color-sand-950, #22201d);
+            width: 20px;
+            height: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+
+            [gls-icon],
+            svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        &:hover {
+            text-decoration: underline;
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--color-primary, #be0000);
+            outline-offset: 4px;
+            border-radius: var(--border-rounded-xs, 2px);
+        }
+    }
+
+    .gls-info-card-footer-note {
+        display: inline-flex;
+        align-items: flex-start;
+        gap: 12px;
+        max-width: 694px;
+
+        @media (min-width: 960px) {
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+
+        .gls-info-card-footer-note-icon {
+            color: var(--color-orange-700, #b12d04);
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            [gls-icon],
+            svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        .gls-info-card-footer-note-text {
+            margin: 0;
+            font-family: var(--gls-font-family-base);
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--color-orange-700, #b12d04);
+
+            @media (max-width: 639px) {
+                font-size: 0.875rem;
+            }
+        }
+    }
+}
+
+// Inverted Context Support for Parent Section
+:is(:--inverse) .gls-info-card-container {
+    .gls-info-card-container-title,
+    .gls-info-card-container-intro {
+        color: #ffffff;
+    }
+
+    .gls-info-card-footer-action {
+        color: #ffffff;
+
+        .gls-info-card-footer-action-icon {
+            color: #ffffff;
+        }
+
+        &:focus-visible {
+            outline-color: #ffffff;
+        }
+    }
+
+    .gls-info-card-footer-note-text {
+        color: var(--color-orange-300, #fcb29b);
+    }
+
+    .gls-info-card-footer-note-icon {
+        color: var(--color-orange-300, #fcb29b);
+    }
+}
