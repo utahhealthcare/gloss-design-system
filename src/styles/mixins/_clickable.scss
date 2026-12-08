@@ -1,0 +1,39 @@
+// ========================================================================
+// Mixin: Clickable (Universal Interactive Pointer Contract)
+// Description: Centralizes WCAG 2.2 AA target size (SC 2.5.8), focus ring
+//              standards (SC 2.4.7/2.4.11), touch ergonomics, and cursor behavior.
+// ========================================================================
+
+/// Universal interactive pointer contract (WCAG 2.2 AA Level)
+/// @param {Length} $min-size [24px] - Minimum touch target width and height
+/// @param {Boolean} $inline-flex [true] - Whether to apply inline-flex alignment
+/// @param {Boolean} $focus-ring [true] - Whether to apply the standard focus ring
+@mixin gls-clickable($min-size: 24px, $inline-flex: true, $focus-ring: true) {
+    @if $inline-flex {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    min-width: $min-size;
+    min-height: $min-size;
+    box-sizing: border-box;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+
+    @if $focus-ring {
+        &:focus-visible {
+            outline: 2px solid transparent;
+            outline-offset: var(--focus-ring-offset, 0);
+            box-shadow: var(--focus-ring-box-shadow);
+        }
+    }
+
+    &:disabled,
+    &.gls-disabled,
+    &[aria-disabled='true'] {
+        cursor: not-allowed;
+        pointer-events: none;
+    }
+}

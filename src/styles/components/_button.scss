@@ -5,9 +5,7 @@
 // ========================================================================
 
 .gls-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    @include gls-clickable;
 
     .gls-button-icon-trailing {
         display: inline-flex;
@@ -256,9 +254,60 @@
             }
         }
 
+        // Tertiary button self-defense: preserves white background, dark text, and red icon/arrow on dark surfaces
+        &.gls-button-tertiary {
+            background-color: #ffffff;
+            color: var(--color-sand-950, #22201d);
+            border: 1px solid rgba(0, 0, 0, 0.2);
+
+            .gls-button-label {
+                color: var(--color-sand-950, #22201d) !important;
+            }
+
+            .gls-button-icon,
+            .gls-button-icon-leading,
+            .gls-button-icon-trailing,
+            .gls-trailing-arrow {
+                color: var(--color-primary) !important;
+
+                svg {
+                    stroke: var(--color-primary) !important;
+                }
+            }
+
+            &:hover,
+            &:focus {
+                background-color: var(--gls-color-muted-background, #f4f4f5);
+                color: var(--color-sand-950, #22201d);
+                border-color: rgba(0, 0, 0, 0.6);
+
+                .gls-button-label {
+                    color: var(--color-sand-950, #22201d) !important;
+                }
+
+                .gls-button-icon,
+                .gls-button-icon-leading,
+                .gls-button-icon-trailing,
+                .gls-trailing-arrow {
+                    color: var(--color-primary) !important;
+
+                    svg {
+                        stroke: var(--color-primary) !important;
+                    }
+                }
+            }
+
+            &:active,
+            &.gls-active {
+                background-color: var(--color-sand-100, #f3efe8);
+                color: var(--color-sand-950, #22201d);
+                border-color: rgba(0, 0, 0, 0.8);
+            }
+        }
+
         &.gls-button-text,
         &.gls-button-link,
-        &.gls-button-arrow-trailing {
+        &.gls-button-arrow-trailing:not(.gls-button-primary):not(.gls-button-tertiary) {
             color: #ffffff;
 
             .gls-button-label,
@@ -374,9 +423,9 @@
 }
 
 // Inverted context for standalone links and trailing arrows inside dark parents
-:--inverse a,
+:--inverse a:not([class*='gls-button']),
 :--inverse .gls-link,
-.gls-light a,
+.gls-light a:not([class*='gls-button']),
 .gls-light .gls-link {
     .gls-trailing-arrow,
     [gls-icon*='arrow'] {

@@ -313,8 +313,7 @@ button:active {
 .gls-link-arrow,
 a.gls-link:has(.gls-trailing-arrow),
 a:not([class*='gls-button']):has(.gls-trailing-arrow) {
-    display: inline-flex;
-    align-items: center;
+    @include gls-clickable;
     text-decoration: none;
 
     > span:not(.gls-trailing-arrow):not([class*='icon']) {
