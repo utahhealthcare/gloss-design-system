@@ -7993,7 +7993,6 @@ select.gls-form-width-xsmall {
   color: rgba(0, 0, 0, 0.6);
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   min-width: 24px;
   min-height: 24px;
   box-sizing: border-box;
@@ -18756,60 +18755,34 @@ button:active .gls-trailing-arrow svg line {
 }
 
 .gls-link-arrow,
-a.gls-link:has(.gls-trailing-arrow),
-a:not([class*=gls-button]):has(.gls-trailing-arrow) {
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link),
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow) {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-width: 24px;
   min-height: 24px;
   box-sizing: border-box;
-  cursor: pointer;
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-}
-.gls-link-arrow:focus-visible,
-a.gls-link:has(.gls-trailing-arrow):focus-visible,
-a:not([class*=gls-button]):has(.gls-trailing-arrow):focus-visible {
-  outline: 2px solid transparent;
-  outline-offset: var(--focus-ring-offset, 0);
-  box-shadow: var(--focus-ring-box-shadow);
-}
-.gls-link-arrow:disabled, .gls-link-arrow.gls-disabled, .gls-link-arrow[aria-disabled=true],
-a.gls-link:has(.gls-trailing-arrow):disabled,
-a.gls-link:has(.gls-trailing-arrow).gls-disabled,
-a.gls-link:has(.gls-trailing-arrow)[aria-disabled=true],
-a:not([class*=gls-button]):has(.gls-trailing-arrow):disabled,
-a:not([class*=gls-button]):has(.gls-trailing-arrow).gls-disabled,
-a:not([class*=gls-button]):has(.gls-trailing-arrow)[aria-disabled=true] {
-  cursor: not-allowed;
-  pointer-events: none;
-}
-.gls-link-arrow,
-a.gls-link:has(.gls-trailing-arrow),
-a:not([class*=gls-button]):has(.gls-trailing-arrow) {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
 .gls-link-arrow > span:not(.gls-trailing-arrow):not([class*=icon]),
-a.gls-link:has(.gls-trailing-arrow) > span:not(.gls-trailing-arrow):not([class*=icon]),
-a:not([class*=gls-button]):has(.gls-trailing-arrow) > span:not(.gls-trailing-arrow):not([class*=icon]) {
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link) > span:not(.gls-trailing-arrow):not([class*=icon]),
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow) > span:not(.gls-trailing-arrow):not([class*=icon]) {
   -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 .gls-link-arrow:hover, .gls-link-arrow:focus,
-a.gls-link:has(.gls-trailing-arrow):hover,
-a.gls-link:has(.gls-trailing-arrow):focus,
-a:not([class*=gls-button]):has(.gls-trailing-arrow):hover,
-a:not([class*=gls-button]):has(.gls-trailing-arrow):focus {
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link):hover,
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link):focus,
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):hover,
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
 .gls-link-arrow:hover > span:not(.gls-trailing-arrow):not([class*=icon]), .gls-link-arrow:focus > span:not(.gls-trailing-arrow):not([class*=icon]),
-a.gls-link:has(.gls-trailing-arrow):hover > span:not(.gls-trailing-arrow):not([class*=icon]),
-a.gls-link:has(.gls-trailing-arrow):focus > span:not(.gls-trailing-arrow):not([class*=icon]),
-a:not([class*=gls-button]):has(.gls-trailing-arrow):hover > span:not(.gls-trailing-arrow):not([class*=icon]),
-a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-trailing-arrow):not([class*=icon]) {
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link):hover > span:not(.gls-trailing-arrow):not([class*=icon]),
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link):focus > span:not(.gls-trailing-arrow):not([class*=icon]),
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):hover > span:not(.gls-trailing-arrow):not([class*=icon]),
+a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus > span:not(.gls-trailing-arrow):not([class*=icon]) {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
@@ -19176,7 +19149,6 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-button {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   min-width: 24px;
   min-height: 24px;
   box-sizing: border-box;
@@ -19192,6 +19164,9 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-button:disabled, .gls-button.gls-disabled, .gls-button[aria-disabled=true] {
   cursor: not-allowed;
   pointer-events: none;
+}
+.gls-button {
+  justify-content: center;
 }
 .gls-button .gls-button-icon-trailing {
   display: inline-flex;
@@ -19251,6 +19226,10 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-button.gls-button-arrow-trailing:hover:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button.gls-button-arrow-trailing:focus-visible:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button.gls-button-arrow-trailing:active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button.gls-button-arrow-trailing.gls-active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button.gls-button-arrow-trailing[aria-pressed=true] .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]):hover:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]):focus-visible:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]):active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow]).gls-active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[gls-icon*=arrow])[aria-pressed=true] .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]):hover:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]):focus-visible:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]):active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow]).gls-active:not(:disabled):not(.gls-disabled):not([aria-disabled=true]) .gls-button-icon-trailing svg line, .gls-button:has(.gls-button-icon-trailing[data-gls-icon*=arrow])[aria-pressed=true] .gls-button-icon-trailing svg line {
   transform: translateX(0) scaleX(0.7);
   opacity: 1;
+}
+.gls-button.gls-button-text {
+  justify-content: flex-start;
+  text-align: left;
 }
 .gls-button.gls-button-text::before {
   content: none;
@@ -25076,19 +25055,27 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
   display: flex;
   align-items: center;
   justify-content: space-between;
+  text-align: left;
   gap: 12px;
   min-height: 50px;
   padding: var(--global-2xsmall-space) 12px var(--global-2xsmall-space) var(--global-small-space);
   background-color: var(--gls-color-reference-neutral-0);
   border-radius: var(--border-rounded-lg);
   color: var(--color-sand-950);
-  -webkit-text-decoration: none;
-  text-decoration: none;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 2px;
   box-sizing: border-box;
   transition: box-shadow 200ms ease;
 }
 .gls-quick-link:visited {
   color: var(--color-sand-950);
+}
+.gls-quick-link .gls-quick-link-arrow,
+.gls-quick-link [gls-icon] {
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
 }
 @media (hover: hover) {
   .gls-quick-link:hover {
@@ -25108,6 +25095,8 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-quick-link:focus-visible {
   outline: 2px solid var(--gls-color-reference-focus);
   outline-offset: 2px;
+  -webkit-text-decoration: none;
+  text-decoration: none;
 }
 .gls-quick-link:focus-visible .gls-quick-link-arrow svg polyline {
   transform: translateX(0) scale(0.9);

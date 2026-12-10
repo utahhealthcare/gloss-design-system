@@ -25062,13 +25062,20 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
   background-color: var(--gls-color-reference-neutral-0);
   border-radius: var(--border-rounded-lg);
   color: var(--color-sand-950);
-  -webkit-text-decoration: none;
-  text-decoration: none;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 2px;
   box-sizing: border-box;
   transition: box-shadow 200ms ease;
 }
 .gls-quick-link:visited {
   color: var(--color-sand-950);
+}
+.gls-quick-link .gls-quick-link-arrow,
+.gls-quick-link [gls-icon] {
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
 }
 @media (hover: hover) {
   .gls-quick-link:hover {
@@ -25088,6 +25095,8 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
 .gls-quick-link:focus-visible {
   outline: 2px solid var(--gls-color-reference-focus);
   outline-offset: 2px;
+  -webkit-text-decoration: none;
+  text-decoration: none;
 }
 .gls-quick-link:focus-visible .gls-quick-link-arrow svg polyline {
   transform: translateX(0) scale(0.9);
