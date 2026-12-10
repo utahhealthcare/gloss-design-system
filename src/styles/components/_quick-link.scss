@@ -10,18 +10,26 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    text-align: left;
     gap: 12px;
     min-height: 50px;
     padding: var(--global-2xsmall-space) 12px var(--global-2xsmall-space) var(--global-small-space);
     background-color: var(--gls-color-reference-neutral-0);
     border-radius: var(--border-rounded-lg);
     color: var(--color-sand-950);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
     box-sizing: border-box;
     transition: box-shadow 200ms ease;
 
     &:visited {
         color: var(--color-sand-950);
+    }
+
+    .gls-quick-link-arrow,
+    [gls-icon] {
+        display: inline-flex;
+        text-decoration: none;
     }
 
     @media (hover: hover) {
@@ -39,6 +47,7 @@
     &:focus-visible {
         outline: 2px solid var(--gls-color-reference-focus);
         outline-offset: 2px;
+        text-decoration: none;
 
         .gls-quick-link-arrow {
             @include gls-trailing-arrow-active;
