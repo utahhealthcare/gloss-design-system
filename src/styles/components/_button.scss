@@ -6,6 +6,7 @@
 
 .gls-button {
     @include gls-clickable;
+    justify-content: center;
 
     .gls-button-icon-trailing {
         display: inline-flex;
@@ -42,6 +43,9 @@
 
     // Text variant: animated underline on the label only so it doesn't span under the icon
     &.gls-button-text {
+        justify-content: flex-start;
+        text-align: left;
+
         &::before {
             content: none;
         }
