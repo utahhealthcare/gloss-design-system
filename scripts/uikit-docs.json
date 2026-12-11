@@ -26,6 +26,18 @@
         {
             "title": "Body",
             "slug": "body"
+        },
+        {
+            "title": "Info Card",
+            "slug": "info-card"
+        },
+        {
+            "title": "Info Card Container",
+            "slug": "info-card-container"
+        },
+        {
+            "title": "Tag",
+            "slug": "tag"
         }
     ]
 }
