@@ -66,7 +66,8 @@ $eyebrow-inverse-color: #ffffff !default;
         .gls-card-muted,
         .gls-card-primary-light,
         .gls-card-secondary-light,
-        .gls-stat-card:not(.gls-stat-card-granite)
+        .gls-stat-card:not(.gls-stat-card-granite),
+        .gls-info-card
     ) {
     .gls-eyebrow:not(.gls-eyebrow-white) {
         color: $eyebrow-color;

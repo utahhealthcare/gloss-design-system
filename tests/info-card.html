@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en-us" dir="ltr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Info Card &amp; Container - Gloss tests</title>
+        <script src="js/test.js"></script>
+        <style>
+            body {
+                padding-bottom: 500px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="gls-container">
+            <h1>Info Card &amp; Container</h1>
+            <p class="gls-text-lead">
+                Structured clinical care cards with governed informational tags, bottom-aligned
+                actions, full-card clickability, and a responsive pair-wrapping container.
+            </p>
+
+            <h2>1. Informational Tags (.gls-tag)</h2>
+            <div class="gls-margin">
+                <span class="gls-tag">
+                    <span class="gls-tag-icon" gls-icon="icon: clock; ratio: 0.8"></span>
+                    <span class="gls-tag-label">Open 24/7</span>
+                </span>
+                <span class="gls-tag">
+                    <span class="gls-tag-icon" gls-icon="icon: location; ratio: 0.8"></span>
+                    <span class="gls-tag-label">2 locations</span>
+                </span>
+                <span class="gls-tag">
+                    <span class="gls-tag-icon" gls-icon="icon: receiver; ratio: 0.8"></span>
+                    <span class="gls-tag-label">Call 801-581-2121</span>
+                </span>
+                <span class="gls-tag">
+                    <span class="gls-tag-label">In crisis? Call or text 988</span>
+                </span>
+            </div>
+
+            <h2>2. Info Card Container with 4 Figma Specimens</h2>
+            <section class="gls-info-card-container" aria-labelledby="immediate-care-title">
+                <div class="gls-info-card-container-header">
+                    <h2 id="immediate-care-title" class="gls-info-card-container-title">
+                        World-class meets Mountain West
+                    </h2>
+                    <p class="gls-info-card-container-intro">Find better answers, faster.</p>
+                </div>
+
+                <div class="gls-info-card-grid">
+                    <!-- Specimen 1: Emergency Care -->
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Emergency Care</h3>
+                                <p class="gls-info-card-text">
+                                    24-hour care for serious or life-threatening issues.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: clock; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">Open 24/7</span>
+                                    </span>
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: location; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">2 locations</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#emergency"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Check Wait Times</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specimen 2: Urgent Care -->
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Urgent Care</h3>
+                                <p class="gls-info-card-text">
+                                    Same-day care for minor illnesses and injuries. Clinic hours
+                                    vary.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: clock; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">Open 7 days a week</span>
+                                    </span>
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: location; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">8 locations</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#urgent"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Check Wait Times</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specimen 3: Virtual Urgent Care -->
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Virtual Urgent Care</h3>
+                                <p class="gls-info-card-text">
+                                    Video visits for minor issues, from wherever you are, 9am -
+                                    8:30pm.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: clock; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">Available 7 days a week</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#virtual"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Start a Virtual Visit</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specimen 4: Mental Health Care -->
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Mental Health Care</h3>
+                                <p class="gls-info-card-text">
+                                    Call or walk in to talk with a therapist about anxiety,
+                                    depression and more.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span class="gls-tag-label"
+                                            >In crisis? Call or text 988</span
+                                        >
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#mental-health"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Get Support</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer with Trigger and Emergency Callout -->
+                <div class="gls-info-card-container-footer">
+                    <button
+                        type="button"
+                        class="gls-info-card-footer-action"
+                        aria-haspopup="dialog"
+                    >
+                        <span
+                            class="gls-info-card-footer-action-icon"
+                            gls-icon="icon: info; ratio: 1"
+                            aria-hidden="true"
+                        ></span>
+                        <span>What's Treated</span>
+                    </button>
+
+                    <div class="gls-emergency-notice gls-emergency-notice-warning" role="note">
+                        <span
+                            class="gls-emergency-notice-icon"
+                            gls-icon="icon: warning; ratio: 1"
+                            aria-hidden="true"
+                        ></span>
+                        <p class="gls-emergency-notice-text">
+                            If you are experiencing a medical emergency, call 911 or visit the
+                            nearest emergency room.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <h2>3. 3-Card Configuration (Equal 33.3% Desktop Columns)</h2>
+            <section class="gls-info-card-container">
+                <div class="gls-info-card-grid">
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Primary Care</h3>
+                                <p class="gls-info-card-text">
+                                    Routine checkups, wellness visits, and preventive care for all
+                                    ages.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: location; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">14 locations</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#primary"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Find a Doctor</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Specialty Care</h3>
+                                <p class="gls-info-card-text">
+                                    Cardiology, neurology, oncology, and over 200 specialties.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: check; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">Top Specialists</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#specialty"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Browse Specialties</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="gls-info-card gls-info-card-clickable">
+                            <div class="gls-info-card-content">
+                                <h3 class="gls-info-card-title">Pharmacy Services</h3>
+                                <p class="gls-info-card-text">
+                                    Prescription refills, home delivery, and specialty medications.
+                                </p>
+                                <div class="gls-info-card-tags">
+                                    <span class="gls-tag">
+                                        <span
+                                            class="gls-tag-icon"
+                                            gls-icon="icon: clock; ratio: 0.8"
+                                        ></span>
+                                        <span class="gls-tag-label">Mail order available</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="gls-info-card-action">
+                                <a
+                                    href="#pharmacy"
+                                    class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                >
+                                    <span class="gls-button-label">Refill Online</span>
+                                    <span
+                                        class="gls-trailing-arrow gls-margin-xsmall-left"
+                                        gls-icon="icon: arrow-right; ratio: 0.9"
+                                    ></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <h2>4. Nested on Inverted Dark Background (.gls-section-granite)</h2>
+            <div class="gls-section gls-section-granite gls-padding">
+                <section class="gls-info-card-container">
+                    <div class="gls-info-card-container-header">
+                        <h2 class="gls-info-card-container-title">Immediate Care on Granite</h2>
+                        <p class="gls-info-card-container-intro">
+                            Cards retain crisp white surface and dark text; title and footer adapt
+                            cleanly.
+                        </p>
+                    </div>
+
+                    <div class="gls-info-card-grid">
+                        <div>
+                            <div class="gls-info-card gls-info-card-clickable">
+                                <div class="gls-info-card-content">
+                                    <h3 class="gls-info-card-title">Emergency Care</h3>
+                                    <p class="gls-info-card-text">
+                                        24-hour care for serious or life-threatening issues.
+                                    </p>
+                                    <div class="gls-info-card-tags">
+                                        <span class="gls-tag">
+                                            <span
+                                                class="gls-tag-icon"
+                                                gls-icon="icon: clock; ratio: 0.8"
+                                            ></span>
+                                            <span class="gls-tag-label">Open 24/7</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="gls-info-card-action">
+                                    <a
+                                        href="#emergency-dark"
+                                        class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                    >
+                                        <span class="gls-button-label">Check Wait Times</span>
+                                        <span
+                                            class="gls-trailing-arrow gls-margin-xsmall-left"
+                                            gls-icon="icon: arrow-right; ratio: 0.9"
+                                        ></span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="gls-info-card gls-info-card-clickable">
+                                <div class="gls-info-card-content">
+                                    <h3 class="gls-info-card-title">Urgent Care</h3>
+                                    <p class="gls-info-card-text">
+                                        Same-day care for minor illnesses and injuries.
+                                    </p>
+                                    <div class="gls-info-card-tags">
+                                        <span class="gls-tag">
+                                            <span
+                                                class="gls-tag-icon"
+                                                gls-icon="icon: location; ratio: 0.8"
+                                            ></span>
+                                            <span class="gls-tag-label">8 locations</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="gls-info-card-action">
+                                    <a
+                                        href="#urgent-dark"
+                                        class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                    >
+                                        <span class="gls-button-label">Check Wait Times</span>
+                                        <span
+                                            class="gls-trailing-arrow gls-margin-xsmall-left"
+                                            gls-icon="icon: arrow-right; ratio: 0.9"
+                                        ></span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gls-info-card-container-footer">
+                        <button
+                            type="button"
+                            class="gls-info-card-footer-action"
+                            aria-haspopup="dialog"
+                        >
+                            <span
+                                class="gls-info-card-footer-action-icon"
+                                gls-icon="icon: info; ratio: 1"
+                                aria-hidden="true"
+                            ></span>
+                            <span>What's Treated</span>
+                        </button>
+                        <div class="gls-emergency-notice gls-emergency-notice-warning" role="note">
+                            <span
+                                class="gls-emergency-notice-icon"
+                                gls-icon="icon: warning; ratio: 1"
+                                aria-hidden="true"
+                            ></span>
+                            <p class="gls-emergency-notice-text">
+                                If you are experiencing a medical emergency, call 911 or visit the
+                                nearest emergency room.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </body>
+</html>
