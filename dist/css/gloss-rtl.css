@@ -24689,6 +24689,9 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-info-card.gls-info-card-clickable:hover {
   border-color: var(--color-sand-300, #cac3b7);
 }
+.gls-info-card.gls-info-card-clickable:hover .gls-trailing-arrow {
+  transform: translateX(-3px);
+}
 .gls-info-card:has(.gls-link-stretched:focus-visible) {
   outline: 2px solid var(--color-primary, #be0000);
   outline-offset: 2px;
@@ -24735,6 +24738,10 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
   padding: 0;
   -webkit-text-decoration: none;
   text-decoration: none;
+  position: static;
+}
+.gls-info-card .gls-info-card-action .gls-button-text::before {
+  display: none;
 }
 .gls-info-card .gls-info-card-action .gls-button-text .gls-button-label {
   -webkit-text-decoration: none;
@@ -24752,6 +24759,17 @@ a:not([class*=gls-button]):has(.gls-trailing-arrow):focus > span:not(.gls-traili
 .gls-info-card .gls-info-card-action .gls-button-text .gls-button-icon-trailing {
   color: var(--color-primary, #be0000);
   margin-right: 8px;
+  transition: transform 200ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gls-info-card .gls-info-card-action .gls-button-text .gls-trailing-arrow,
+  .gls-info-card .gls-info-card-action .gls-button-text .gls-button-icon-trailing {
+    transition: none;
+    transform: none !important;
+  }
+}
+.gls-info-card .gls-link-stretched {
+  position: static;
 }
 .gls-info-card .gls-link-stretched::after {
   position: absolute;
