@@ -17,6 +17,15 @@
     // Single Image: Full Width, 3:2 Aspect Ratio
     // ----------------------------------------------------------------------
     &-ratio-3-2 {
+        &:has(.gls-border-rounded) {
+            border-radius: var(--border-rounded-lg, 8px);
+            overflow: hidden;
+
+            .gls-image-advanced-img {
+                border-radius: 0 !important;
+            }
+        }
+
         .gls-image-advanced-img {
             display: block;
             width: 100%;
@@ -29,6 +38,15 @@
     // Single Image: Responsive Fixed Height
     // ----------------------------------------------------------------------
     &-fixed-height {
+        &:has(.gls-border-rounded) {
+            border-radius: var(--border-rounded-lg, 8px);
+            overflow: hidden;
+
+            .gls-image-advanced-img {
+                border-radius: 0 !important;
+            }
+        }
+
         .gls-image-advanced-img {
             display: block;
             width: 100%;
@@ -60,7 +78,6 @@
             display: grid;
             position: relative;
             width: 100%;
-            max-width: 500px;
             aspect-ratio: 1 / 1;
         }
 
@@ -68,6 +85,16 @@
         .gls-image-advanced-image {
             grid-area: 1 / 1;
             max-width: 100%;
+
+            // Wrapper acts as window frame clipping mask for rounded corners
+            &:has(.gls-border-rounded) {
+                border-radius: var(--border-rounded-lg, 8px);
+                overflow: hidden;
+
+                .gls-image-advanced-img {
+                    border-radius: 0 !important;
+                }
+            }
 
             .gls-image-advanced-img {
                 display: block;

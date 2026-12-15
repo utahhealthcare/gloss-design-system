@@ -311,10 +311,12 @@ button:active {
 
 // Links with trailing arrows: scope underline strictly to text so it does not bleed under or past the icon
 .gls-link-arrow,
-a.gls-link:has(.gls-trailing-arrow),
-a:not([class*='gls-button']):has(.gls-trailing-arrow) {
+a.gls-link:has(.gls-trailing-arrow):not(.gls-quick-link),
+a:not([class*='gls-button']):not(.gls-quick-link):has(.gls-trailing-arrow) {
     display: inline-flex;
     align-items: center;
+    min-height: 24px;
+    box-sizing: border-box;
     text-decoration: none;
 
     > span:not(.gls-trailing-arrow):not([class*='icon']) {
