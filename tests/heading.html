@@ -11,6 +11,69 @@
         <div class="gls-container">
             <h1>Heading</h1>
 
+            <h2>Semantic Headings (h1–h6) vs Classes (.gls-h1–.gls-h6)</h2>
+            <p class="gls-text-lead">
+                Verified against Figma Responsive Headings spec: font-weight 700 across all levels,
+                line-height ratios (1.2 for H1/H2, 1.3 for H3/H4, 1.4 for H5/H6), tracking, and
+                responsive scales across Desktop (960px+), Tablet (640px–959px), and Mobile
+                (&lt;640px).
+            </p>
+
+            <div class="gls-child-width-1-2@m gls-grid-match gls-margin-bottom" gls-grid>
+                <div>
+                    <div class="gls-card gls-card-default gls-card-body">
+                        <span class="gls-badge gls-margin-small-bottom"
+                            >Semantic HTML Elements</span
+                        >
+                        <h1>Heading 1 (h1)</h1>
+                        <h2>Heading 2 (h2)</h2>
+                        <h3>Heading 3 (h3)</h3>
+                        <h4>Heading 4 (h4)</h4>
+                        <h5>Heading 5 (h5)</h5>
+                        <h6>Heading 6 (h6)</h6>
+                    </div>
+                </div>
+                <div>
+                    <div class="gls-card gls-card-default gls-card-body">
+                        <span class="gls-badge gls-margin-small-bottom"
+                            >Class Modifiers on Divs</span
+                        >
+                        <div class="gls-h1">Heading 1 (.gls-h1)</div>
+                        <div class="gls-h2">Heading 2 (.gls-h2)</div>
+                        <div class="gls-h3">Heading 3 (.gls-h3)</div>
+                        <div class="gls-h4">Heading 4 (.gls-h4)</div>
+                        <div class="gls-h5">Heading 5 (.gls-h5)</div>
+                        <div class="gls-h6">Heading 6 (.gls-h6)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gls-margin-medium-top gls-margin-bottom">
+                <div class="gls-card gls-card-default gls-card-body">
+                    <span class="gls-badge gls-margin-small-bottom">Cross-Level Overrides</span>
+                    <p class="gls-text-meta gls-margin-small-bottom">
+                        Semantic heading tags visually overridden using class modifiers (e.g.
+                        <code>&lt;h2 class="gls-h1"&gt;</code>).
+                    </p>
+                    <div class="gls-child-width-1-2@m gls-grid-match" gls-grid>
+                        <div>
+                            <h2 class="gls-h1">&lt;h2 class="gls-h1"&gt; (Visually H1)</h2>
+                            <h1 class="gls-h2">&lt;h1 class="gls-h2"&gt; (Visually H2)</h1>
+                            <h4 class="gls-h2">&lt;h4 class="gls-h2"&gt; (Visually H2)</h4>
+                        </div>
+                        <div>
+                            <h2 class="gls-h4">&lt;h2 class="gls-h4"&gt; (Visually H4)</h2>
+                            <h3 class="gls-h5">&lt;h3 class="gls-h5"&gt; (Visually H5)</h3>
+                            <h2 class="gls-heading-xlarge">
+                                &lt;h2 class="gls-heading-xlarge"&gt; (Display XL)
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="gls-margin-large-top gls-margin-large-bottom" />
+
             <div class="gls-margin">
                 <button
                     class="gls-button gls-button-default"
