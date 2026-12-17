@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en-us" dir="ltr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Story Carousel - Gloss tests</title>
+        <script src="js/test.js"></script>
+        <style>
+            body {
+                padding-bottom: 500px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="gls-container gls-margin-large-top">
+            <h1>Story Carousel</h1>
+            <p class="gls-text-lead">
+                Horizontal scrolling rail of narrative story cards under a fluid heading, intro, and
+                custom circular slidenav navigation controls.
+            </p>
+
+            <hr class="gls-margin-large" />
+
+            <h2>1. Default Story Carousel (Light Context)</h2>
+            <div class="gls-story-carousel gls-margin-medium-top" gls-slider="finite: true">
+                <div class="gls-story-carousel-header">
+                    <div class="gls-story-carousel-heading-group">
+                        <h2 class="gls-story-carousel-title">World-Renowned Utah-Proud</h2>
+                        <p class="gls-story-carousel-intro">
+                            We’re pushing what’s possible every day.
+                        </p>
+                    </div>
+                    <div class="gls-story-carousel-nav">
+                        <button
+                            type="button"
+                            class="gls-story-carousel-nav-btn gls-story-carousel-nav-prev"
+                            gls-slider-item="previous"
+                            aria-label="Previous stories"
+                        >
+                            <span
+                                gls-icon="icon: chevron-left; ratio: 1.1"
+                                aria-hidden="true"
+                            ></span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gls-story-carousel-nav-btn gls-story-carousel-nav-next"
+                            gls-slider-item="next"
+                            aria-label="Next stories"
+                        >
+                            <span
+                                gls-icon="icon: chevron-right; ratio: 1.1"
+                                aria-hidden="true"
+                            ></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gls-slider-container gls-story-carousel-container">
+                    <ul class="gls-slider-items gls-story-carousel-track">
+                        <li class="gls-story-carousel-item">
+                            <article
+                                class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                            >
+                                <div class="gls-story-card__media">
+                                    <div class="gls-story-card__media-wrapper">
+                                        <div
+                                            style="
+                                                width: 100%;
+                                                height: 100%;
+                                                background: var(--color-sand-200, #dfdad1);
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: center;
+                                            "
+                                        >
+                                            <span
+                                                gls-icon="icon: image; ratio: 2"
+                                                style="color: var(--color-sand-500, #9f9689)"
+                                            ></span>
+                                        </div>
+                                        <div class="gls-story-card__scrim" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                                <div class="gls-story-card__content">
+                                    <h3 class="gls-story-card__title">
+                                        Advancing cancer research with targeted therapies
+                                    </h3>
+                                    <div class="gls-story-card__action">
+                                        <a
+                                            href="#"
+                                            class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                        >
+                                            <span class="gls-button-label">Read story</span>
+                                            <span
+                                                class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                gls-icon="icon: arrow-right; ratio: 0.9"
+                                                aria-hidden="true"
+                                            ></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="gls-story-carousel-item">
+                            <article
+                                class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                            >
+                                <div class="gls-story-card__media">
+                                    <div class="gls-story-card__media-wrapper">
+                                        <div
+                                            style="
+                                                width: 100%;
+                                                height: 100%;
+                                                background: var(--color-sand-200, #dfdad1);
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: center;
+                                            "
+                                        >
+                                            <span
+                                                gls-icon="icon: image; ratio: 2"
+                                                style="color: var(--color-sand-500, #9f9689)"
+                                            ></span>
+                                        </div>
+                                        <div class="gls-story-card__scrim" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                                <div class="gls-story-card__content">
+                                    <h3 class="gls-story-card__title">
+                                        Precision genetics shaping pediatric clinical care
+                                    </h3>
+                                    <div class="gls-story-card__action">
+                                        <a
+                                            href="#"
+                                            class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                        >
+                                            <span class="gls-button-label">Read story</span>
+                                            <span
+                                                class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                gls-icon="icon: arrow-right; ratio: 0.9"
+                                                aria-hidden="true"
+                                            ></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="gls-story-carousel-item">
+                            <article
+                                class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                            >
+                                <div class="gls-story-card__media">
+                                    <div class="gls-story-card__media-wrapper">
+                                        <div
+                                            style="
+                                                width: 100%;
+                                                height: 100%;
+                                                background: var(--color-sand-200, #dfdad1);
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: center;
+                                            "
+                                        >
+                                            <span
+                                                gls-icon="icon: image; ratio: 2"
+                                                style="color: var(--color-sand-500, #9f9689)"
+                                            ></span>
+                                        </div>
+                                        <div class="gls-story-card__scrim" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                                <div class="gls-story-card__content">
+                                    <h3 class="gls-story-card__title">
+                                        Comprehensive heart and vascular surgery innovation
+                                    </h3>
+                                    <div class="gls-story-card__action">
+                                        <a
+                                            href="#"
+                                            class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                        >
+                                            <span class="gls-button-label">Read story</span>
+                                            <span
+                                                class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                gls-icon="icon: arrow-right; ratio: 0.9"
+                                                aria-hidden="true"
+                                            ></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                        <li class="gls-story-carousel-item">
+                            <article
+                                class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                            >
+                                <div class="gls-story-card__media">
+                                    <div class="gls-story-card__media-wrapper">
+                                        <div
+                                            style="
+                                                width: 100%;
+                                                height: 100%;
+                                                background: var(--color-sand-200, #dfdad1);
+                                                display: flex;
+                                                align-items: center;
+                                                justify-content: center;
+                                            "
+                                        >
+                                            <span
+                                                gls-icon="icon: image; ratio: 2"
+                                                style="color: var(--color-sand-500, #9f9689)"
+                                            ></span>
+                                        </div>
+                                        <div class="gls-story-card__scrim" aria-hidden="true"></div>
+                                    </div>
+                                </div>
+                                <div class="gls-story-card__content">
+                                    <h3 class="gls-story-card__title">
+                                        Brain and stroke emergency response network
+                                    </h3>
+                                    <div class="gls-story-card__action">
+                                        <a
+                                            href="#"
+                                            class="gls-button gls-button-text gls-button-arrow-trailing gls-link-stretched"
+                                        >
+                                            <span class="gls-button-label">Read story</span>
+                                            <span
+                                                class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                gls-icon="icon: arrow-right; ratio: 0.9"
+                                                aria-hidden="true"
+                                            ></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="gls-margin-large" />
+
+            <h2>2. Inverted / Dark Context (.gls-section-granite)</h2>
+        </div>
+
+        <section class="gls-section gls-section-granite gls-margin-medium-top gls-padding">
+            <div class="gls-container">
+                <div class="gls-story-carousel" gls-slider="finite: true">
+                    <div class="gls-story-carousel-header">
+                        <div class="gls-story-carousel-heading-group">
+                            <h2 class="gls-story-carousel-title">World-Renowned Utah-Proud</h2>
+                            <p class="gls-story-carousel-intro">
+                                Inverted surface test verifying white headings, contrast, and
+                                controls.
+                            </p>
+                        </div>
+                        <div class="gls-story-carousel-nav">
+                            <button
+                                type="button"
+                                class="gls-story-carousel-nav-btn gls-story-carousel-nav-prev"
+                                gls-slider-item="previous"
+                                aria-label="Previous stories"
+                            >
+                                <span
+                                    gls-icon="icon: chevron-left; ratio: 1.1"
+                                    aria-hidden="true"
+                                ></span>
+                            </button>
+                            <button
+                                type="button"
+                                class="gls-story-carousel-nav-btn gls-story-carousel-nav-next"
+                                gls-slider-item="next"
+                                aria-label="Next stories"
+                            >
+                                <span
+                                    gls-icon="icon: chevron-right; ratio: 1.1"
+                                    aria-hidden="true"
+                                ></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gls-slider-container gls-story-carousel-container">
+                        <ul class="gls-slider-items gls-story-carousel-track">
+                            <li class="gls-story-carousel-item">
+                                <article
+                                    class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                                >
+                                    <div class="gls-story-card__media">
+                                        <div class="gls-story-card__media-wrapper">
+                                            <div
+                                                style="
+                                                    width: 100%;
+                                                    height: 100%;
+                                                    background: var(--color-sand-200, #dfdad1);
+                                                    display: flex;
+                                                    align-items: center;
+                                                    justify-content: center;
+                                                "
+                                            >
+                                                <span
+                                                    gls-icon="icon: image; ratio: 2"
+                                                    style="color: var(--color-sand-500, #9f9689)"
+                                                ></span>
+                                            </div>
+                                            <div
+                                                class="gls-story-card__scrim"
+                                                aria-hidden="true"
+                                            ></div>
+                                        </div>
+                                    </div>
+                                    <div class="gls-story-card__content">
+                                        <h3 class="gls-story-card__title">
+                                            Advancing cancer research with targeted therapies
+                                        </h3>
+                                        <div class="gls-story-card__action">
+                                            <a
+                                                href="#"
+                                                class="gls-button gls-button-text gls-button-arrow-trailing"
+                                            >
+                                                <span class="gls-button-label">Read story</span>
+                                                <span
+                                                    class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                    gls-icon="icon: arrow-right; ratio: 0.9"
+                                                    aria-hidden="true"
+                                                ></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="gls-story-carousel-item">
+                                <article
+                                    class="gls-story-card gls-story-card--image gls-story-card-clickable"
+                                >
+                                    <div class="gls-story-card__media">
+                                        <div class="gls-story-card__media-wrapper">
+                                            <div
+                                                style="
+                                                    width: 100%;
+                                                    height: 100%;
+                                                    background: var(--color-sand-200, #dfdad1);
+                                                    display: flex;
+                                                    align-items: center;
+                                                    justify-content: center;
+                                                "
+                                            >
+                                                <span
+                                                    gls-icon="icon: image; ratio: 2"
+                                                    style="color: var(--color-sand-500, #9f9689)"
+                                                ></span>
+                                            </div>
+                                            <div
+                                                class="gls-story-card__scrim"
+                                                aria-hidden="true"
+                                            ></div>
+                                        </div>
+                                    </div>
+                                    <div class="gls-story-card__content">
+                                        <h3 class="gls-story-card__title">
+                                            Precision genetics shaping pediatric clinical care
+                                        </h3>
+                                        <div class="gls-story-card__action">
+                                            <a
+                                                href="#"
+                                                class="gls-button gls-button-text gls-button-arrow-trailing"
+                                            >
+                                                <span class="gls-button-label">Read story</span>
+                                                <span
+                                                    class="gls-trailing-arrow gls-margin-xsmall-left"
+                                                    gls-icon="icon: arrow-right; ratio: 0.9"
+                                                    aria-hidden="true"
+                                                ></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

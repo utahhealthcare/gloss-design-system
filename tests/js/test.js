@@ -537,6 +537,7 @@
         'stack',
         'stat-card',
         'story-card',
+        'story-carousel',
         'stepper',
         'sticky-navbar',
         'sticky-parallax',
