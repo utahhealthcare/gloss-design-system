@@ -352,6 +352,7 @@ $breakpoint-xlarge: 1600px;
     --global-gradient-background: linear-gradient(180deg, #f2f2f2 0, #d9d9d9 100%);
 
     /* Rebrand Backgrounds for Section componeont */
+    --color-section-gradient-mist: #eaf3f1;
     --gradient-cool-blue: linear-gradient(180deg, var(--color-lake-50) 0%, var(--color-white) 100%);
     --gradient-subtle-grey: linear-gradient(
         180deg,
@@ -363,6 +364,13 @@ $breakpoint-xlarge: 1600px;
         var(--color-sand-100) 0%,
         var(--color-sand-50) 45%,
         var(--color-white) 100%
+    );
+    --gradient-lake-sand-white: linear-gradient(
+        180deg,
+        var(--color-lake-100, #ddf1f6) 0%,
+        var(--color-section-gradient-mist, #eaf3f1) 30%,
+        var(--color-sand-50, #f8f6f4) 65%,
+        var(--color-white, #ffffff) 100%
     );
 
     /* Border */
@@ -479,11 +487,31 @@ $breakpoint-xlarge: 1600px;
 
     /* Section variables */
     --section-padding-vertical: var(--global-medium-space);
+    --section-gradient-max-height: 1562px;
+}
+
+@media (min-width: 640px) {
+    :root {
+        --section-gradient-max-height: 1770px;
+    }
 }
 
 @media (min-width: $breakpoint-medium) {
     :root {
         --section-padding-vertical: var(--global-xlarge-space);
+        --section-gradient-max-height: 1265px;
+    }
+}
+
+@media (min-width: $breakpoint-large) {
+    :root {
+        --section-gradient-max-height: 1351px;
+    }
+}
+
+@media (min-width: 1760px) {
+    :root {
+        --section-gradient-max-height: 1405px;
     }
 }
 

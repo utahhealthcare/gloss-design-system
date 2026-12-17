@@ -12,6 +12,92 @@
     overflow: hidden;
     border-radius: var(--border-rounded-lg);
     box-sizing: border-box;
+
+    // Headings default to dark emphasis text
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .gls-h1,
+    .gls-h2,
+    .gls-h3,
+    .gls-h4,
+    .gls-h5,
+    .gls-h6 {
+        color: var(--gls-heading-color, var(--global-emphasis-color));
+    }
+
+    // Light background variants explicitly enforce dark headings even inside inverted parent sections
+    &.gls-background-granite-300,
+    &.gls-background-default,
+    &.gls-background-muted,
+    &.gls-background-primary-light,
+    &.gls-background-secondary-light {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .gls-h1,
+        .gls-h2,
+        .gls-h3,
+        .gls-h4,
+        .gls-h5,
+        .gls-h6 {
+            color: var(--gls-heading-color, var(--global-emphasis-color));
+        }
+    }
+
+    // Dark background variants explicitly invert headings to white text
+    &.gls-light,
+    &.gls-background-primary,
+    &.gls-background-secondary,
+    &.gls-background-tertiary,
+    &.gls-background-granite-700,
+    &.gls-background-granite-900,
+    &.gls-background-sand-800 {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .gls-h1,
+        .gls-h2,
+        .gls-h3,
+        .gls-h4,
+        .gls-h5,
+        .gls-h6 {
+            color: var(--global-inverse-color);
+        }
+    }
+}
+
+// Reset light banners when nested in inverted sections (such as .gls-section-granite or :--inverse)
+:is(:--inverse, .gls-section-granite) {
+    .gls-quick-links-banner:not(.gls-light):not(.gls-background-primary):not(
+            .gls-background-secondary
+        ):not(.gls-background-tertiary):not(.gls-background-granite-700):not(
+            .gls-background-granite-900
+        ):not(.gls-background-sand-800) {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .gls-h1,
+        .gls-h2,
+        .gls-h3,
+        .gls-h4,
+        .gls-h5,
+        .gls-h6 {
+            color: var(--gls-heading-color, var(--global-emphasis-color));
+        }
+    }
 }
 
 /*
