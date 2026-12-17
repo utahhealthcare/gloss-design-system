@@ -11,8 +11,15 @@ $story-card-title-font-family: var(--gls-font-family-heading, 'Archivo', sans-se
 $story-card-title-font-feature-settings: var(--gls-font-feature-settings-heading, normal) !default;
 $story-card-title-font-weight: 700 !default;
 $story-card-title-font-size: 1.5rem !default;
-$story-card-title-line-height: 1.56 !default;
+$story-card-title-line-height: 1.35 !default;
 $story-card-title-color: var(--global-color, #1a1a1a) !default;
+
+// Sizing per Figma spec
+$story-card-width-desktop: 315px !default;
+$story-card-width-desktop-hover: 331px !default; // +16px widening
+$story-card-width-tablet: 292.5px !default;
+$story-card-media-height-desktop: 560px !default;
+$story-card-media-height-tablet: 520px !default;
 
 .gls-story-card {
     position: relative;
@@ -20,9 +27,58 @@ $story-card-title-color: var(--global-color, #1a1a1a) !default;
     flex-direction: column;
     box-shadow: none;
     transform: none;
-    transition: none;
     background: transparent;
     width: 100%;
+    box-sizing: border-box;
+
+    @media (min-width: 640px) {
+        width: $story-card-width-tablet;
+        max-width: $story-card-width-tablet;
+    }
+
+    @media (min-width: 960px) {
+        width: $story-card-width-desktop;
+        max-width: $story-card-width-desktop-hover;
+        transition: width 550ms cubic-bezier(0.33, 0, 0.15, 1);
+
+        &:hover {
+            width: $story-card-width-desktop-hover;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            transition: none;
+            width: $story-card-width-desktop !important;
+        }
+    }
+
+    // Clickable card modifier
+    &.gls-story-card-clickable {
+        cursor: pointer;
+
+        &:has(.gls-link-stretched:focus-visible) {
+            outline: 2px solid var(--color-focus, #0056b3);
+            outline-offset: 4px;
+            border-radius: $story-card-border-radius;
+        }
+
+        &:hover,
+        &:focus-within {
+            .gls-button-label {
+                text-decoration: underline;
+            }
+
+            .gls-trailing-arrow {
+                transform: translateX(3px);
+            }
+        }
+    }
+
+    .gls-link-stretched::after {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        content: '';
+    }
 
     // Media Panel
     .gls-story-card-media,
@@ -36,28 +92,20 @@ $story-card-title-color: var(--global-color, #1a1a1a) !default;
 
         @media (min-width: 640px) {
             aspect-ratio: auto;
-            height: 520px;
+            height: $story-card-media-height-tablet;
         }
 
-        @media (min-width: 1200px) {
-            height: 560px;
+        @media (min-width: 960px) {
+            height: $story-card-media-height-desktop;
         }
     }
 
-    .gls-story-card-media-link,
     .gls-story-card-media-wrapper,
-    &__media-link,
     &__media-wrapper {
         display: block;
         width: 100%;
         height: 100%;
         position: relative;
-        text-decoration: none;
-    }
-
-    .gls-story-card-media-link,
-    &__media-link {
-        cursor: pointer;
     }
 
     .gls-story-card-image,
@@ -84,13 +132,26 @@ $story-card-title-color: var(--global-color, #1a1a1a) !default;
     }
 
     // Content Block Below Image
+    // Content width stays locked to resting width so text does not reflow during hover widening
     .gls-story-card-content,
     &__content {
         display: flex;
         flex-direction: column;
-        padding: 1rem 1rem 0 0;
+        padding: 1rem 0.5rem 0 0;
         gap: 0.75rem;
         flex-grow: 1;
+        width: 100%;
+        box-sizing: border-box;
+
+        @media (min-width: 640px) {
+            width: $story-card-width-tablet;
+            max-width: $story-card-width-tablet;
+        }
+
+        @media (min-width: 960px) {
+            width: $story-card-width-desktop;
+            max-width: $story-card-width-desktop;
+        }
     }
 
     .gls-story-card-title,
@@ -114,9 +175,33 @@ $story-card-title-color: var(--global-color, #1a1a1a) !default;
         padding-top: 0.25rem;
 
         .gls-button-label {
-            // padding: 0;
             font-size: 1.125rem;
             font-weight: 700;
+        }
+
+        .gls-trailing-arrow {
+            transition: transform 250ms ease-out;
+
+            @media (prefers-reduced-motion: reduce) {
+                transition: none;
+                transform: none !important;
+            }
+        }
+    }
+}
+
+// Inverted Context Support
+:is(:--inverse) .gls-story-card {
+    .gls-story-card-title,
+    &__title {
+        color: #ffffff;
+    }
+
+    .gls-button-text {
+        color: #ffffff;
+
+        .gls-trailing-arrow {
+            color: #ffffff;
         }
     }
 }
