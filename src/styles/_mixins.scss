@@ -2,6 +2,8 @@
 // Gloss Shared Mixins & Layout Shells
 // ========================================================================
 
+@import 'mixins/clickable';
+
 /*
  * Boxed Shell: Snaps full-bleed layout containers to a centered 1600px column
  * with 16px rounded corners on ultra-wide viewports (>= 1760px).

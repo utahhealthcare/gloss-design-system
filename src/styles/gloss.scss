@@ -4,12 +4,12 @@
 // Import Gloss Variables & UIkit Overrides
 @import 'variables';
 
+// Import Gloss Custom Mixins
+@import 'mixins';
+
 // Load UIkit default variables & mixins
 @import 'uikit/src/scss/variables-theme.scss';
 @import 'uikit/src/scss/mixins-theme.scss';
-
-// Load Gloss shared mixins
-@import 'mixins';
 
 // Load Gloss UIkit mixin hooks
 @import 'overrides';
