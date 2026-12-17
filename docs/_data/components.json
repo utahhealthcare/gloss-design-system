@@ -144,6 +144,14 @@
         "slug": "image"
     },
     {
+        "title": "Info Card",
+        "slug": "info-card"
+    },
+    {
+        "title": "Info Card Container",
+        "slug": "info-card-container"
+    },
+    {
         "title": "Inverse",
         "slug": "inverse"
     },
@@ -294,6 +302,10 @@
     {
         "title": "Table",
         "slug": "table"
+    },
+    {
+        "title": "Tag",
+        "slug": "tag"
     },
     {
         "title": "Text",

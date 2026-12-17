@@ -131,6 +131,7 @@
 
     // Custom Workarounds for Light Cards nested on Inverted Dark Backgrounds
     :is(:--inverse) .gls-stat-card:not(.gls-stat-card-granite),
+    :is(:--inverse) .gls-info-card,
     :is(:--inverse) .uk-card-default,
     :is(:--inverse) .uk-card-outline,
     :is(:--inverse) .uk-card-muted,
