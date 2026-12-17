@@ -1,0 +1,102 @@
+// ========================================================================
+// Component: Emergency Notice
+// Description: Clinical safety warnings, alerts, and advisory callouts
+// ========================================================================
+
+.gls-emergency-notice {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 694px;
+    box-sizing: border-box;
+
+    .gls-emergency-notice-icon {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+        margin-top: 2px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        [gls-icon],
+        svg {
+            width: 20px;
+            height: 20px;
+        }
+    }
+
+    .gls-emergency-notice-text {
+        margin: 0;
+        font-family: var(--gls-font-family-base);
+        font-size: 1rem;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+
+        @media (max-width: 639px) {
+            font-size: 0.875rem;
+        }
+    }
+
+    // 1. Warning Variant (Default: Clinical Emergency)
+    &,
+    &.gls-emergency-notice-warning {
+        color: var(--color-error-text-dark, #b12d04);
+
+        .gls-emergency-notice-icon,
+        .gls-emergency-notice-text {
+            color: var(--color-error-text-dark, #b12d04);
+        }
+    }
+
+    // 2. Info Variant (Lake Blue 700)
+    &.gls-emergency-notice-info {
+        color: var(--color-info-text, #00768c);
+
+        .gls-emergency-notice-icon,
+        .gls-emergency-notice-text {
+            color: var(--color-info-text, #00768c);
+        }
+    }
+
+    // 3. Neutral Variant (Charcoal Sand 950)
+    &.gls-emergency-notice-neutral {
+        color: var(--color-sand-950, #22201d);
+
+        .gls-emergency-notice-icon,
+        .gls-emergency-notice-text {
+            color: var(--color-sand-950, #22201d);
+        }
+    }
+
+    // Dark / Inverted Surface Self-Defense
+    :is(:--inverse, .gls-section-primary, .gls-section-granite, .gls-light) & {
+        &,
+        &.gls-emergency-notice-warning {
+            color: var(--color-orange-300, #ffb39b);
+
+            .gls-emergency-notice-icon,
+            .gls-emergency-notice-text {
+                color: var(--color-orange-300, #ffb39b);
+            }
+        }
+
+        &.gls-emergency-notice-info {
+            color: var(--color-lake-200, #bcebf3);
+
+            .gls-emergency-notice-icon,
+            .gls-emergency-notice-text {
+                color: var(--color-lake-200, #bcebf3);
+            }
+        }
+
+        &.gls-emergency-notice-neutral {
+            color: #ffffff;
+
+            .gls-emergency-notice-icon,
+            .gls-emergency-notice-text {
+                color: #ffffff;
+            }
+        }
+    }
+}
