@@ -30572,18 +30572,30 @@ a.gls-social-youtube:active {
   outline-offset: 4px;
   border-radius: var(--border-rounded-lg, 8px);
 }
-.gls-story-card.gls-story-card-clickable:hover .gls-button-label, .gls-story-card.gls-story-card-clickable:focus-within .gls-button-label {
-  -webkit-text-decoration: underline;
-  text-decoration: underline;
+.gls-story-card.gls-story-card-clickable:hover .gls-button-label::before, .gls-story-card.gls-story-card-clickable:focus-within .gls-button-label::before {
+  right: 0;
 }
-.gls-story-card.gls-story-card-clickable:hover .gls-trailing-arrow, .gls-story-card.gls-story-card-clickable:focus-within .gls-trailing-arrow {
-  transform: translateX(3px);
+.gls-story-card.gls-story-card-clickable:hover .gls-trailing-arrow svg polyline,
+.gls-story-card.gls-story-card-clickable:hover .gls-button-icon-trailing svg polyline, .gls-story-card.gls-story-card-clickable:focus-within .gls-trailing-arrow svg polyline,
+.gls-story-card.gls-story-card-clickable:focus-within .gls-button-icon-trailing svg polyline {
+  transform: translateX(0) scale(0.9);
+}
+.gls-story-card.gls-story-card-clickable:hover .gls-trailing-arrow svg line,
+.gls-story-card.gls-story-card-clickable:hover .gls-button-icon-trailing svg line, .gls-story-card.gls-story-card-clickable:focus-within .gls-trailing-arrow svg line,
+.gls-story-card.gls-story-card-clickable:focus-within .gls-button-icon-trailing svg line {
+  transform: translateX(0) scaleX(0.7);
+  opacity: 1;
+}
+.gls-story-card .gls-link-stretched,
+.gls-story-card .gls-button-text {
+  position: static;
 }
 .gls-story-card .gls-link-stretched::after {
   position: absolute;
   inset: 0;
   z-index: 2;
   content: "";
+  cursor: pointer;
 }
 .gls-story-card .gls-story-card-media, .gls-story-card__media {
   position: relative;

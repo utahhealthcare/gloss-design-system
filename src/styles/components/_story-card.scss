@@ -63,14 +63,20 @@ $story-card-media-height-tablet: 520px !default;
 
         &:hover,
         &:focus-within {
-            .gls-button-label {
-                text-decoration: underline;
+            .gls-button-label::before {
+                right: 0;
             }
 
-            .gls-trailing-arrow {
-                transform: translateX(3px);
+            .gls-trailing-arrow,
+            .gls-button-icon-trailing {
+                @include gls-trailing-arrow-active;
             }
         }
+    }
+
+    .gls-link-stretched,
+    .gls-button-text {
+        position: static;
     }
 
     .gls-link-stretched::after {
@@ -78,6 +84,7 @@ $story-card-media-height-tablet: 520px !default;
         inset: 0;
         z-index: 2;
         content: '';
+        cursor: pointer;
     }
 
     // Media Panel
