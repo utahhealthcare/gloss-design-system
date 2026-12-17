@@ -596,3 +596,32 @@ To collapse all vertical margins, paddings, and sibling gaps between child compo
     </div>
 </div>
 ```
+
+## Boxed Section Shell
+
+By default or on ultra-wide viewports (1760px and wider), add `.gls-section-boxed` to constrain the outer background shell to a maximum width of 1600px with centered alignment and 16px rounded corners, matching the Banner Section / Hero Banner. On viewports below 1760px, it naturally spans the full viewport width. To allow a section to stretch edge-to-edge indefinitely on ultra-wide screens, omit this modifier.
+
+| Class                | Description                                                                                             |
+| -------------------- | ------------------------------------------------------------------------------------------------------- |
+| `.gls-section-boxed` | Caps the outer section shell at 1600px on ultra-wide displays (≥ 1760px) with 16px radius and overflow. |
+
+<div class="gls-docs-example">
+<div class="gls-section gls-section-muted gls-section-boxed">
+    <div class="gls-container">
+        <h3>Boxed section shell</h3>
+        <p>On ultra-wide screens (≥ 1760px), this section caps at 1600px and centers with 16px rounded corners.</p>
+    </div>
+</div>
+</div>
+
+```html
+<div class="gls-section gls-section-muted gls-section-boxed">
+    <div class="gls-container">
+        <h3>Boxed section shell</h3>
+        <p>
+            On ultra-wide screens (≥ 1760px), this section caps at 1600px and centers with 16px
+            rounded corners.
+        </p>
+    </div>
+</div>
+```
