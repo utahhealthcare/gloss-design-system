@@ -265,6 +265,36 @@
     * + p {
         margin-top: 12px;
     }
+
+    em,
+    i {
+        font-style: italic;
+        color: inherit;
+    }
+
+    strong,
+    b {
+        font-weight: 700;
+        color: inherit;
+    }
+
+    a:not([class*='gls-button']) {
+        color: var(--color-white, #ffffff);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        &:hover,
+        &:focus {
+            color: var(--color-white, #ffffff);
+            text-decoration: none;
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--color-white, #ffffff);
+            outline-offset: 2px;
+            border-radius: var(--border-rounded-xs, 2px);
+        }
+    }
 }
 
 // Search Box Panel

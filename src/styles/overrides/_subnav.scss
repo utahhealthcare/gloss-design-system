@@ -7,6 +7,7 @@
         border-radius: $subnav-pill-item-active-border-radius;
     }
     .uk-subnav > * > :first-child {
+        @include gls-clickable($inline-flex: false);
         text-transform: $subnav-item-text-transform;
         text-decoration: none;
     }

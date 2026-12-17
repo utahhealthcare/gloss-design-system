@@ -4,6 +4,9 @@
 // Import Gloss Variables & UIkit Overrides
 @import 'variables';
 
+// Import Gloss Custom Mixins
+@import 'mixins';
+
 // Load UIkit default variables & mixins
 @import 'uikit/src/scss/variables-theme.scss';
 @import 'uikit/src/scss/mixins-theme.scss';
@@ -30,6 +33,7 @@
 @import 'components/emergency-notice';
 @import 'components/eyebrow';
 @import 'components/font';
+@import 'components/footer-nav';
 @import 'components/hack';
 @import 'components/hero-banner';
 @import 'components/highlight-row';

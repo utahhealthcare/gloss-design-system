@@ -108,4 +108,45 @@
         background: $section-gradient-sand-background;
         color: $global-color;
     }
+
+    .uk-section-gradient-lake-sand-white {
+        --gls-inverse: dark;
+        background-color: var(--color-white, #ffffff);
+        background-image: $section-gradient-lake-sand-white-background;
+        background-size: 100% min(100%, var(--section-gradient-max-height));
+        background-repeat: no-repeat;
+        color: $global-color;
+    }
+
+    // Flush content: collapses vertical margins, paddings, and sibling gaps between direct children
+    // so stacked components sit flush against each other
+    .uk-section-flush-content {
+        > .uk-container > *,
+        .uk-container > [data-canvas-slot] > * {
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+        }
+
+        > .uk-container > * + *,
+        .uk-container > [data-canvas-slot] > * + * {
+            margin-top: 0 !important;
+        }
+
+        > .uk-container > [class*='uk-grid'] + [class*='uk-grid'],
+        > .uk-container > * + [class*='uk-grid'],
+        > .uk-container > * + [class*='uk-grid-margin'],
+        .uk-container > [data-canvas-slot] > [class*='uk-grid'] + [class*='uk-grid'],
+        .uk-container > [data-canvas-slot] > * + [class*='uk-grid'],
+        .uk-container > [data-canvas-slot] > * + [class*='uk-grid-margin'] {
+            margin-top: 0 !important;
+        }
+
+        > .uk-container > [class*='uk-section'],
+        > .uk-container > [class*='uk-padding'],
+        .uk-container > [data-canvas-slot] > [class*='uk-section'],
+        .uk-container > [data-canvas-slot] > [class*='uk-padding'] {
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+        }
+    }
 }
