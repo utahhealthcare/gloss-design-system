@@ -6,7 +6,6 @@
     --base-body-color: #{$inverse-global-color};
     --base-link-color: #{$inverse-global-emphasis-color};
     --base-link-hover-color: #{$inverse-global-emphasis-color};
-    --base-code-color: #{$inverse-global-color};
     --base-em-color: #{$inverse-global-emphasis-color};
     --base-heading-color: #{$inverse-global-emphasis-color};
     --base-list-marker-color: #{$inverse-global-color};
@@ -27,7 +26,7 @@
     --gls-body-link-visited-thickness: 2px;
 
     // Plain Link Inversion: Ensure icons inside inverted links inherit pure white
-    a,
+    a:not([class*='button']),
     .gls-link {
         color: #ffffff;
 

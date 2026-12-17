@@ -1,0 +1,26 @@
+// ========================================================================
+// Gloss Shared Mixins & Layout Shells
+// ========================================================================
+
+/*
+ * Boxed Shell: Snaps full-bleed layout containers to a centered 1600px column
+ * with 16px rounded corners on ultra-wide viewports (>= 1760px).
+ */
+/* stylelint-disable no-invalid-position-declaration */
+@mixin gls-boxed-shell($max-width: 1600px, $breakpoint: 1760px, $border-radius: 16px) {
+    @media (min-width: $breakpoint) {
+        max-width: $max-width;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: $border-radius;
+        overflow: hidden;
+    }
+}
+/* stylelint-enable no-invalid-position-declaration */
+
+/*
+ * Standalone Utility Class: Boxed Shell
+ */
+.gls-boxed-shell {
+    @include gls-boxed-shell;
+}

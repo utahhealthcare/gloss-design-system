@@ -256,9 +256,47 @@
             }
         }
 
+        &.gls-button-tertiary {
+            background-color: #ffffff;
+            color: var(--color-sand-950, #22201d);
+            border: 1px solid rgba(0, 0, 0, 0.2);
+
+            .gls-button-label,
+            .gls-button-icon,
+            .gls-button-icon-leading {
+                color: var(--color-sand-950, #22201d);
+            }
+
+            .gls-button-icon-trailing {
+                color: var(--color-primary, #be0000);
+            }
+
+            &:hover,
+            &:focus {
+                background-color: var(--gls-color-muted-background, #f4f4f5);
+                color: var(--color-sand-950, #22201d);
+                border-color: rgba(0, 0, 0, 0.6);
+
+                .gls-button-label,
+                .gls-button-icon,
+                .gls-button-icon-leading {
+                    color: var(--color-sand-950, #22201d);
+                }
+
+                .gls-button-icon-trailing {
+                    color: var(--color-primary-hover, #9c0000);
+                }
+            }
+
+            &:active,
+            &.gls-active {
+                background-color: #e5e5e7;
+                color: var(--color-sand-950, #22201d);
+            }
+        }
+
         &.gls-button-text,
-        &.gls-button-link,
-        &.gls-button-arrow-trailing {
+        &.gls-button-link {
             color: #ffffff;
 
             .gls-button-label,
