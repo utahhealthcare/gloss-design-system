@@ -1,6 +1,6 @@
 // ========================================================================
 // Component: Image
-// Description: Responsive image styles and aspect ratio modifiers
+// Description: Responsive image styles, aspect ratio modifiers, and parallax frame
 // ========================================================================
 
 .gls-image {
@@ -14,5 +14,45 @@
         aspect-ratio: 3 / 2;
         object-fit: cover;
         object-position: center;
+    }
+}
+
+/*
+ * Parallax Image Frame
+ * Constrained viewport window with overscan for smooth vertical scroll parallax
+ * - Amplitude: ±12% of image height
+ * - Overscan: 16% top and bottom
+ * - Height: 132% of frame height (100% + 2 * 16%)
+ */
+
+.gls-image-parallax-frame {
+    position: relative;
+    overflow: hidden;
+    display: block;
+    width: 100%;
+
+    &.gls-border-rounded {
+        border-radius: var(--border-rounded-md);
+    }
+
+    &.gls-image-3-2 {
+        aspect-ratio: 3 / 2;
+    }
+
+    .gls-image-parallax-img {
+        position: relative;
+        top: -16%;
+        height: 132%;
+        width: 100%;
+        object-fit: cover;
+        will-change: transform;
+        display: block;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .gls-image-parallax-img {
+            transform: translateY(0) !important;
+            will-change: auto !important;
+        }
     }
 }
