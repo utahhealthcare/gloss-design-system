@@ -39,7 +39,6 @@ The Gloss Footer suite provides a complete, cohesive system for institutional fo
 | `.gls-footer-contact-links`      | List of telephone and email contact links in Sofia Pro Bold (weight 700).                                                                    |
 | `.gls-footer-social-icons`       | Flex-wrapping container with an 8px gap for social media icon links.                                                                         |
 | `.gls-social-btn`                | 48×48px accessible social button with 8px rounded corners and transparent background with 15% white hover state.                             |
-| `.gls-footer-disclaimer`         | Institutional disclaimer copy in 14px 80% opacity white text with underlined links.                                                          |
 | `.gls-footer-navigation-col`     | Container for navigation columns. Flattened on tablet via `display: contents !important`.                                                   |
 | `.gls-footer-nav`                | Primary navigation wrapper element (`<nav>`).                                                                                               |
 | `.gls-footer-nav-columns`        | Columns container list (`<ul>`) with accordion integration (`.gls-accordion`).                                                               |
@@ -88,11 +87,13 @@ The Gloss Footer suite provides a complete, cohesive system for institutional fo
                             <div class="gls-footer-contact-links">
                                 <div class="gls-footer-contact-link-item">
                                     <a href="tel:8015812121" class="gls-button gls-button-text">
+                                        <span class="gls-button-icon-leading gls-margin-small-right" gls-icon="icon: receiver; ratio: 0.9" aria-hidden="true"></span>
                                         <span class="gls-button-label">801-581-2121</span>
                                     </a>
                                 </div>
                                 <div class="gls-footer-contact-link-item">
                                     <a href="mailto:contact@uhealth.utah.edu" class="gls-button gls-button-text">
+                                        <span class="gls-button-icon-leading gls-margin-small-right" gls-icon="icon: mail; ratio: 0.9" aria-hidden="true"></span>
                                         <span class="gls-button-label">contact@uhealth.utah.edu</span>
                                     </a>
                                 </div>
@@ -111,8 +112,8 @@ The Gloss Footer suite provides a complete, cohesive system for institutional fo
                                     <span gls-icon="icon: youtube"></span>
                                 </a>
                             </div>
-                            <div class="gls-footer-disclaimer">
-                                <h4>Scheduling: <strong>801-213-9500</strong></h4>
+                            <div class="gls-body-secondary gls-margin-medium-top">
+                                <p class="gls-margin-remove-bottom">Scheduling: <strong><a href="tel:8012139500">801-213-9500</a></strong></p>
                                 <p><strong>University of Utah Health</strong> is the state’s only academic medical center.</p>
                             </div>
                         </div>
@@ -226,6 +227,7 @@ The Gloss Footer suite provides a complete, cohesive system for institutional fo
                         <div class="gls-footer-contact-links">
                             <div class="gls-footer-contact-link-item">
                                 <a href="tel:8015812121" class="gls-button gls-button-text">
+                                    <span class="gls-button-icon-leading gls-margin-small-right" gls-icon="icon: receiver; ratio: 0.9" aria-hidden="true"></span>
                                     <span class="gls-button-label">801-581-2121</span>
                                 </a>
                             </div>
@@ -240,7 +242,7 @@ The Gloss Footer suite provides a complete, cohesive system for institutional fo
                             </a>
                         </div>
 
-                        <div class="gls-footer-disclaimer">
+                        <div class="gls-body-secondary gls-margin-medium-top">
                             <p><strong>University of Utah Health</strong> is the state’s only academic medical center.</p>
                         </div>
                     </div>
