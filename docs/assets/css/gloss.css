@@ -26189,14 +26189,14 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
 }
 .gls-footer-social-block .gls-footer-address {
   font-family: var(--gls-font-family-base, "Sofia Pro", sans-serif);
-  font-size: 14px;
+  font-size: var(--global-small-font-size);
   line-height: 1.6;
   color: #ffffff;
   margin: 0 0 20px;
 }
 @media (min-width: 960px) {
   .gls-footer-social-block .gls-footer-address {
-    font-size: 16px;
+    font-size: var(--global-medium-font-size);
   }
 }
 .gls-footer-social-block .gls-footer-contact-links {
@@ -26286,7 +26286,7 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
     padding: 4px 0;
     box-sizing: border-box;
     font-family: var(--gls-font-family-base, "Sofia Pro", sans-serif);
-    font-size: 16px;
+    font-size: var(--global-medium-font-size);
     line-height: 1.5;
     color: var(--gls-body-link-color, #ffffff) !important;
     -webkit-text-decoration: none !important;
@@ -26334,7 +26334,7 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
     display: block !important;
     font-family: var(--gls-font-family-base, "Sofia Pro", sans-serif);
     font-weight: 600;
-    font-size: 18px;
+    font-size: var(--global-large-font-size);
     line-height: 1.4;
     color: #ffffff !important;
     margin: 0 0 16px;
@@ -26362,7 +26362,7 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
     padding: 4px 0;
     box-sizing: border-box;
     font-family: var(--gls-font-family-base, "Sofia Pro", sans-serif);
-    font-size: 18px;
+    font-size: var(--global-large-font-size);
     line-height: 1.5;
     color: var(--gls-body-link-color, #ffffff) !important;
     -webkit-text-decoration: none !important;
@@ -26405,12 +26405,12 @@ a:not([class*=gls-button]):not(.gls-quick-link):has(.gls-trailing-arrow):focus >
   padding: 0;
   gap: 8px 24px;
   font-family: var(--gls-font-family-base, "Sofia Pro", sans-serif);
-  font-size: 14px;
+  font-size: var(--global-small-font-size);
   line-height: 1.5;
 }
 @media (min-width: 640px) {
   .gls-footer-legal-list {
-    font-size: 16px;
+    font-size: var(--global-medium-font-size);
   }
 }
 .gls-footer-legal-list .gls-footer-legal-item {
