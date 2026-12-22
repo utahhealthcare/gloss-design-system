@@ -106,33 +106,14 @@
     }
 
     .gls-footer-contact-links {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
         margin-bottom: 20px;
 
         .gls-footer-contact-link-item {
-            margin-bottom: 6px;
-
-            &:last-child {
-                margin-bottom: 0;
-            }
-
-            .gls-button-text {
-                font-family: var(--gls-font-family-base, 'Sofia Pro', sans-serif);
-                font-size: 16px;
-                font-weight: 700;
-                line-height: 1.5;
-                min-height: 28px;
-                color: #ffffff;
-
-                @media (min-width: $breakpoint-medium) {
-                    font-size: 18px;
-                }
-
-                .gls-button-label {
-                    font-family: var(--gls-font-family-base, 'Sofia Pro', sans-serif);
-                    font-weight: 700;
-                    color: #ffffff;
-                }
-            }
+            display: flex;
+            align-items: center;
         }
     }
 
@@ -262,10 +243,15 @@
         }
 
         .gls-footer-nav-item {
-            padding: 6px 0;
             list-style: none;
+            margin: 0;
 
             a.gls-footer-nav-link {
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                padding: 4px 0;
+                box-sizing: border-box;
                 font-family: var(--gls-font-family-base, 'Sofia Pro', sans-serif);
                 font-size: 16px;
                 line-height: 1.5;
@@ -352,9 +338,14 @@
 
         .gls-footer-nav-item {
             list-style: none;
-            margin-bottom: 12px;
+            margin-bottom: 4px;
 
             a.gls-footer-nav-link {
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                padding: 4px 0;
+                box-sizing: border-box;
                 font-family: var(--gls-font-family-base, 'Sofia Pro', sans-serif);
                 font-size: 18px;
                 line-height: 1.5;
@@ -398,19 +389,30 @@
 .gls-footer-legal-list {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 16px 24px;
+    gap: 8px 24px;
     font-family: var(--gls-font-family-base, 'Sofia Pro', sans-serif);
     font-size: 14px;
     line-height: 1.5;
 
     @media (min-width: $breakpoint-small) {
-        font-size: 18px;
+        font-size: 16px;
+    }
+
+    .gls-footer-legal-item {
+        display: inline-flex;
+        align-items: center;
     }
 
     .gls-footer-legal-item a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 4px 0;
+        box-sizing: border-box;
         font-family: inherit;
         font-size: inherit;
         line-height: inherit;
@@ -439,6 +441,9 @@
     }
 
     .gls-footer-legal-copyright {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
         color: #ffffff;
     }
 }
