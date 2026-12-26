@@ -109,6 +109,12 @@
         color: $global-color;
     }
 
+    // Boxed Section Shell: Snaps to a centered 1600px column with 16px corners
+    // on ultra-wide viewports (>= 1760px), matching Hero Banner and layout shells.
+    .uk-section-boxed {
+        @include gls-boxed-shell;
+    }
+
     .uk-section-gradient-lake-sand-white {
         --gls-inverse: dark;
         background-color: var(--color-white, #ffffff);
