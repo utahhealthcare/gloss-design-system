@@ -8,13 +8,8 @@
     position: relative;
     width: 100%;
 
-    // From 1760px, snaps to the 1600px column with 16px corners
-    @media (min-width: 1760px) {
-        max-width: 1600px;
-        margin: 0 auto;
-        border-radius: 16px;
-        overflow: hidden;
-    }
+    // Snaps to centered 1600px column on ultra-wide viewports (>= 1760px)
+    @include gls-boxed-shell;
 
     // Slideshow container sizing
     .gls-slideshow-items {
