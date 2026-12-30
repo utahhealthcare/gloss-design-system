@@ -115,14 +115,14 @@ Gloss defines a responsive typography scale across mobile, tablet, and desktop v
 
 ### Responsive Scale Matrix
 
-| Heading | Mobile (&lt;640px) | Tablet (640px–959px) | Desktop (&ge;960px) | Line Height | Tracking | Weight |
-| ------- | ------------------ | -------------------- | ------------------- | ----------- | -------- | ------ |
-| **H1**  | 36px (2xl)         | 44px (4xl)           | 52px (5xl)          | 1.2         | -0.01em  | 700    |
-| **H2**  | 30px (xl)          | 36px (2xl)           | 44px (4xl)          | 1.2         | -0.01em  | 700    |
-| **H3**  | 24px (lg)          | 30px (xl)            | 30px (xl)           | 1.3         | -0.01em  | 700    |
-| **H4**  | 20px (md)          | 24px (lg)            | 24px (lg)           | 1.3         | 0        | 700    |
-| **H5**  | 18px (sm)          | 20px (md)            | 20px (md)           | 1.4         | 0        | 700    |
-| **H6**  | 16px (base)        | 18px (sm)            | 18px (sm)           | 1.4         | 0        | 700    |
+| Heading | Mobile (&lt;640px) | Tablet (640px–959px) | Desktop (&ge;960px) | Line Height | Tracking          | Weight |
+| ------- | ------------------ | -------------------- | ------------------- | ----------- | ----------------- | ------ |
+| **H1**  | 36px (2xl)         | 44px (4xl)           | 52px (5xl)          | 1.2         | -0.01em / -0.02em | 700    |
+| **H2**  | 30px (xl)          | 36px (2xl)           | 44px (4xl)          | 1.2         | -0.01em           | 700    |
+| **H3**  | 24px (lg)          | 30px (xl)            | 30px (xl)           | 1.3         | 0 / -0.01em       | 700    |
+| **H4**  | 20px (md)          | 24px (lg)            | 24px (lg)           | 1.3         | 0                 | 700    |
+| **H5**  | 18px (sm)          | 20px (md)            | 20px (md)           | 1.4         | 0                 | 700    |
+| **H6**  | 16px (base)        | 18px (sm)            | 18px (sm)           | 1.4         | 0                 | 700    |
 
 ### Semantic Elements vs Classes
 
