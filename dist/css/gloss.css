@@ -30832,12 +30832,6 @@ a.gls-social-youtube:active {
   min-width: 0;
 }
 .gls-story-carousel .gls-story-carousel-title {
-  font-family: var(--gls-font-family-heading);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-  color: var(--color-sand-950, #22201d);
-  font-size: clamp(1.875rem, 3.5vw, 2.75rem);
   margin: 0;
 }
 .gls-story-carousel .gls-story-carousel-intro {
@@ -30903,7 +30897,6 @@ a.gls-social-youtube:active {
   margin-top: 24px;
   width: 100%;
   box-sizing: border-box;
-  overflow-x: clip;
 }
 @media (min-width: 640px) {
   .gls-story-carousel .gls-story-carousel-container {
@@ -30915,35 +30908,36 @@ a.gls-social-youtube:active {
     margin-top: 40px;
   }
 }
-.gls-story-carousel .gls-story-carousel-track {
-  display: flex;
-  flex-wrap: nowrap;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.gls-story-carousel .gls-story-carousel-track,
+.gls-story-carousel .gls-slider-items {
   gap: 10px;
   min-height: 480px;
 }
 @media (min-width: 640px) {
-  .gls-story-carousel .gls-story-carousel-track {
+  .gls-story-carousel .gls-story-carousel-track,
+  .gls-story-carousel .gls-slider-items {
     min-height: 520px;
   }
 }
 @media (min-width: 960px) {
-  .gls-story-carousel .gls-story-carousel-track {
+  .gls-story-carousel .gls-story-carousel-track,
+  .gls-story-carousel .gls-slider-items {
     min-height: 560px;
   }
 }
 .gls-story-carousel .gls-story-carousel-track > *,
-.gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item {
+.gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item,
+.gls-story-carousel .gls-slider-items > *,
+.gls-story-carousel .gls-slider-items .gls-story-carousel-item {
   flex: 0 0 85%;
   width: 85%;
   min-width: 260px;
-  box-sizing: border-box;
 }
 @media (min-width: 640px) {
   .gls-story-carousel .gls-story-carousel-track > *,
-  .gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item {
+  .gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item,
+  .gls-story-carousel .gls-slider-items > *,
+  .gls-story-carousel .gls-slider-items .gls-story-carousel-item {
     flex: 0 0 292.5px;
     width: 292.5px;
     min-width: 292.5px;
@@ -30951,7 +30945,9 @@ a.gls-social-youtube:active {
 }
 @media (min-width: 960px) {
   .gls-story-carousel .gls-story-carousel-track > *,
-  .gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item {
+  .gls-story-carousel .gls-story-carousel-track .gls-story-carousel-item,
+  .gls-story-carousel .gls-slider-items > *,
+  .gls-story-carousel .gls-slider-items .gls-story-carousel-item {
     flex: 0 0 auto;
     width: auto;
     min-width: 315px;
