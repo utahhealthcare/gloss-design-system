@@ -361,3 +361,36 @@ Gloss adds responsive layout options for editorial single and dual image present
     </div>
 </div>
 ```
+
+## Parallax image frame
+
+Gloss provides an overscanned viewport container for subtle vertical scroll parallax:
+
+| Class                       | Description                                                                                     |
+| --------------------------- | ----------------------------------------------------------------------------------------------- |
+| `.gls-image-parallax-frame` | Constrained window frame with `overflow: hidden` and optional aspect ratio or rounded corners.  |
+| `.gls-image-parallax-img`   | Overscanned image (132% height, -16% top offset) providing a safe buffer for ±12% scroll drift. |
+
+### Parallax image (3:2 aspect ratio)
+
+<div class="gls-docs-example">
+<div class="gls-image-parallax-frame gls-image-3-2 gls-border-rounded">
+    <img
+        class="gls-image gls-image-parallax-img"
+        src="images/photo.jpg"
+        alt="Parallax image sample"
+        data-gls-parallax="y: -12%, 12%; target: !.gls-image-parallax-frame; media: @m"
+    />
+</div>
+</div>
+
+```html
+<div class="gls-image-parallax-frame gls-image-3-2 gls-border-rounded">
+    <img
+        class="gls-image gls-image-parallax-img"
+        src="images/photo.jpg"
+        alt="Parallax image sample"
+        data-gls-parallax="y: -12%, 12%; target: !.gls-image-parallax-frame; media: @m"
+    />
+</div>
+```

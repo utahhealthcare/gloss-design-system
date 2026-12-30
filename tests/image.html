@@ -48,6 +48,46 @@
                 </div>
             </div>
 
+            <h2>Parallax Image Frame</h2>
+            <p class="gls-text-lead">
+                Constrained window frame (<code>.gls-image-parallax-frame</code>) with subtle
+                vertical scroll parallax (<code>.gls-image-parallax-img</code>). Uses 132% image
+                height with 16% top/bottom overscan to guarantee zero exposed edges during
+                &plusmn;12% scroll drift.
+            </p>
+
+            <div class="gls-child-width-1-2@m gls-margin-medium-bottom" gls-grid>
+                <div>
+                    <h3>3:2 Aspect Ratio + Parallax</h3>
+                    <div class="gls-image-parallax-frame gls-image-3-2 gls-border-rounded">
+                        <img
+                            class="gls-image gls-image-parallax-img"
+                            src="images/photo.jpg"
+                            alt="Parallax 3:2 landscape sample"
+                            data-gls-parallax="y: -12%, 12%; target: !.gls-image-parallax-frame; media: @m"
+                        />
+                    </div>
+                    <p class="gls-margin-small-top">
+                        Scroll vertically to observe smooth parallax drift inside the rounded 3:2
+                        frame.
+                    </p>
+                </div>
+                <div>
+                    <h3>Custom Fixed Height Frame + Parallax</h3>
+                    <div class="gls-image-parallax-frame gls-border-rounded" style="height: 320px">
+                        <img
+                            class="gls-image gls-image-parallax-img"
+                            src="images/dark.jpg"
+                            alt="Parallax fixed height sample"
+                            data-gls-parallax="y: -12%, 12%; target: !.gls-image-parallax-frame; media: @m"
+                        />
+                    </div>
+                    <p class="gls-margin-small-top">
+                        Fluid container with fixed height and overscanned parallax image.
+                    </p>
+                </div>
+            </div>
+
             <h2>Advanced Image</h2>
 
             <div class="gls-child-width-1-2@m gls-margin-medium-bottom" gls-grid>
