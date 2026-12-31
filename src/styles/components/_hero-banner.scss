@@ -19,7 +19,7 @@
         list-style: none;
 
         // Desktop (960px+): Screen height - nav - 20px, clamped 520px to 680px
-        @media (min-width: 960px) {
+        @media (min-width: $breakpoint-medium) {
             height: clamp(520px, calc(100vh - 100px), 680px);
             overflow: hidden;
         }
@@ -31,7 +31,7 @@
         }
 
         // On mobile/tablet (< 960px), allow flow so the search box can sit beneath the photo
-        @media (max-width: 959px) {
+        @media (max-width: ($breakpoint-medium - 1px)) {
             height: auto !important;
             aspect-ratio: auto !important;
             min-height: max-content;
@@ -52,7 +52,7 @@
     flex-direction: column;
     width: 100%;
 
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         height: 100%;
         position: relative;
     }
@@ -73,14 +73,14 @@
     padding: 16px 20px 20px;
 
     // Tablet (640–959px): 50% of the screen, min 360px
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         height: 50vh;
         min-height: 360px;
         padding: 40px;
     }
 
     // Desktop (960px+): Fills entire slide item
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         position: absolute;
         inset: 0;
         height: 100%;
@@ -89,7 +89,7 @@
         z-index: 1;
     }
 
-    @media (min-width: 1200px) {
+    @media (min-width: $breakpoint-large) {
         padding: 40px 80px;
     }
 
@@ -129,12 +129,12 @@
     left: 20px;
     z-index: 2;
 
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         top: 40px;
         left: 40px;
     }
 
-    @media (min-width: 1200px) {
+    @media (min-width: $breakpoint-large) {
         left: 80px;
     }
 
@@ -168,11 +168,11 @@
     color: var(--color-white, #ffffff);
     max-width: 100%;
 
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         max-width: calc(100% - 460px - 32px);
     }
 
-    @media (min-width: 1200px) {
+    @media (min-width: $breakpoint-large) {
         max-width: calc(100% - 600px - 32px);
     }
 }
@@ -195,12 +195,12 @@
     font-size: var(--heading-2xlarge-font-size, 36px);
 
     // Tablet (640–959px): up to 56px
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         font-size: 56px;
     }
 
     // Desktop (960px+): scales at 5.6vw up to 88px max
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         font-size: clamp(54px, 5.6vw, 88px);
     }
 }
@@ -222,12 +222,12 @@
     font-size: var(--heading-2xlarge-font-size, 36px);
 
     // Tablet (640–959px): up to 56px
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         font-size: 56px;
     }
 
     // Desktop (960px+): scales at 5.6vw up to 88px max
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         font-size: clamp(54px, 5.6vw, 88px);
     }
 }
@@ -248,7 +248,7 @@
     }
 
     // 640px+: 18px body copy with 20px top gap
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         margin-top: 20px;
         font-size: var(--global-large-font-size, 18px);
     }
@@ -304,12 +304,12 @@
     padding: 20px;
 
     // Tablet (640–959px): full width beneath photo with 40px padding
-    @media (min-width: 640px) {
+    @media (min-width: $breakpoint-small) {
         padding: 40px;
     }
 
     // Desktop (960px+): inside photo, bottom right, beside headline
-    @media (min-width: 960px) {
+    @media (min-width: $breakpoint-medium) {
         position: absolute;
         bottom: 40px;
         right: 40px;
@@ -318,18 +318,18 @@
         height: 238px;
 
         // 960–1199px: scales 460px to 520px (grows 1px per 4px of screen)
-        width: calc(460px + (100vw - 960px) * 0.25);
+        width: calc(460px + (100vw - #{$breakpoint-medium}) * 0.25);
     }
 
     // 1200–1599px: scales 520px to 600px (reaches 600px at 1280px)
-    @media (min-width: 1200px) {
+    @media (min-width: $breakpoint-large) {
         right: 80px;
         bottom: 40px;
-        width: clamp(520px, calc(520px + (100vw - 1200px)), 600px);
+        width: clamp(520px, calc(520px + (100vw - #{$breakpoint-large})), 600px);
     }
 
     // 1600px+: fixed 600px
-    @media (min-width: 1600px) {
+    @media (min-width: $breakpoint-xlarge) {
         width: 600px;
     }
 
