@@ -59,6 +59,12 @@ $story-card-media-height-tablet: 520px !default;
             outline: 2px solid var(--color-focus, #0056b3);
             outline-offset: 4px;
             border-radius: $story-card-border-radius;
+
+            .gls-link-stretched:focus,
+            .gls-link-stretched:focus-visible {
+                outline: none !important;
+                box-shadow: none !important;
+            }
         }
 
         &:hover,
@@ -199,6 +205,10 @@ $story-card-media-height-tablet: 520px !default;
 
 // Inverted Context Support
 :is(:--inverse) .gls-story-card {
+    &.gls-story-card-clickable:has(.gls-link-stretched:focus-visible) {
+        outline-color: #ffffff;
+    }
+
     .gls-story-card-title,
     &__title {
         color: #ffffff;

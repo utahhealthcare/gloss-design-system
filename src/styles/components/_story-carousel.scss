@@ -112,7 +112,10 @@
     // Viewport & Track
     .gls-story-carousel-container {
         margin-top: 24px;
-        width: 100%;
+        margin-left: -12px;
+        margin-right: -12px;
+        padding: 12px;
+        width: auto;
         box-sizing: border-box;
 
         @media (min-width: $breakpoint-small) {
@@ -126,7 +129,7 @@
 
     .gls-story-carousel-track,
     .gls-slider-items {
-        gap: 10px;
+        margin-left: -10px;
         min-height: 480px;
 
         @media (min-width: $breakpoint-small) {
@@ -139,20 +142,22 @@
 
         > *,
         .gls-story-carousel-item {
-            flex: 0 0 85%;
-            width: 85%;
-            min-width: 260px;
+            padding-left: 10px;
+            box-sizing: border-box;
+            flex: 0 0 calc(85% + 10px);
+            width: calc(85% + 10px);
+            min-width: 270px;
 
             @media (min-width: $breakpoint-small) {
-                flex: 0 0 292.5px;
-                width: 292.5px;
-                min-width: 292.5px;
+                flex: 0 0 302.5px;
+                width: 302.5px;
+                min-width: 302.5px;
             }
 
             @media (min-width: $breakpoint-medium) {
                 flex: 0 0 auto;
                 width: auto;
-                min-width: 315px;
+                min-width: 325px;
             }
         }
     }
